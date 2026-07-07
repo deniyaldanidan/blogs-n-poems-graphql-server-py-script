@@ -24,6 +24,7 @@ def login(username: str, password: str, email: str, name: str):
         auth_token = user_register(
             username=username, password=password, email=email, name=name
         )
+        # print(auth_token)
         s.headers.update({"Authorization": f"Bearer {auth_token}"})
         return s
     print(req.json())

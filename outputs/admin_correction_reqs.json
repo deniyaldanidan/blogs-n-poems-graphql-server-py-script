@@ -1,0 +1,140 @@
+[
+  {
+    "id": 19,
+    "correction": "Thank you for your submission. Please review your blog for grammar, spelling, and punctuation errors before resubmitting. Improving the overall readability will help readers better understand your content.",
+    "contentId": 20,
+    "contentType": "blog",
+    "user": {
+      "name": "arthur king",
+      "username": "arthur_k",
+      "joinedAt": 1783382400000,
+      "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together."
+    },
+    "deadline": 1784102155000,
+    "updatedAt": 1783441570000,
+    "status": "corrected",
+    "correctionContent": {
+      "title": "Getting Started with Cloud Computing",
+      "description": "An introduction to cloud computing, its benefits, deployment models, and why businesses are embracing the cloud.",
+      "content": "Cloud computing has transformed the way individuals and organizations store, manage, and process data. Instead of relying solely on physical servers located within company offices, businesses can rent computing resources over the internet from cloud service providers. This approach reduces upfront infrastructure costs while offering scalability, reliability, and flexibility. The three primary service models are Infrastructure as a Service, Platform as a Service, and Software as a Service. Each model provides different levels of control and management depending on business needs. Organizations can choose between public, private, hybrid, or multi-cloud deployment strategies based on security requirements and operational goals. Cloud computing also enables remote collaboration by allowing employees to access applications and files securely from anywhere with an internet connection. Features such as automated backups, disaster recovery, and elastic resource allocation help organizations improve resilience while minimizing downtime. Security remains a shared responsibility between cloud providers and customers, making proper identity management, encryption, and monitoring essential. As cloud technologies continue to evolve, businesses are increasingly integrating artificial intelligence, serverless computing, and container orchestration into their cloud environments. Understanding cloud computing has become a valuable skill for developers, IT professionals, and business leaders alike. Organizations that successfully adopt cloud solutions often gain improved operational efficiency, faster product development, and greater agility in responding to changing market demands.",
+      "createdAt": 1783441544000,
+      "updatedAt": 1783441570000,
+      "archive": false
+    }
+  },
+  {
+    "id": 20,
+    "correction": "Your blog contains useful information, but the content organization could be improved. Please rearrange the paragraphs and headings to create a more logical flow from introduction to conclusion.",
+    "contentId": 15,
+    "contentType": "blog",
+    "user": {
+      "name": "alwin marwin",
+      "username": "alwin_",
+      "joinedAt": 1783382400000,
+      "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day."
+    },
+    "deadline": 1783742156000,
+    "updatedAt": 1783441570000,
+    "status": "corrected",
+    "correctionContent": {
+      "title": "A Beginner's Guide to REST APIs",
+      "description": "Understand what REST APIs are, how they work, and why they are essential in modern application development.",
+      "content": "REST APIs have become the standard method for communication between applications over the internet. REST, which stands for Representational State Transfer, defines a set of architectural principles for designing web services that are scalable, maintainable, and easy to understand. A REST API allows clients, such as web browsers or mobile applications, to send HTTP requests to servers using methods like GET, POST, PUT, PATCH, and DELETE. These requests typically exchange data in JSON format, making integration simple across different programming languages and platforms. Proper API design includes meaningful endpoint naming, consistent response structures, appropriate status codes, authentication, validation, and comprehensive documentation. REST APIs enable frontend and backend teams to work independently while allowing multiple applications to reuse the same backend services. As businesses increasingly adopt microservices and cloud-native architectures, understanding REST API design has become an essential skill for software developers. Whether building an e-commerce platform, social media application, or enterprise software, REST APIs provide the communication layer that connects different components into a cohesive system.",
+      "createdAt": 1783441543000,
+      "updatedAt": 1783441570000,
+      "archive": false
+    }
+  },
+  {
+    "id": 21,
+    "correction": "We've reviewed your blog and recommend making a few revisions before publication. Please improve sentence clarity, remove repetitive content, and ensure the formatting is consistent throughout the article.",
+    "contentId": 19,
+    "contentType": "blog",
+    "user": {
+      "name": "arthur king",
+      "username": "arthur_k",
+      "joinedAt": 1783382400000,
+      "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together."
+    },
+    "deadline": 1783814156000,
+    "updatedAt": 1783441570000,
+    "status": "corrected",
+    "correctionContent": {
+      "title": "Why Responsive Web Design Matters More Than Ever",
+      "description": "Learn why responsive web design is essential for modern websites and how it improves user experience across all devices.",
+      "content": "Responsive web design has become a fundamental requirement for creating successful websites in today's digital landscape. With users accessing websites from smartphones, tablets, laptops, and desktop computers, a website must adapt seamlessly to different screen sizes and resolutions. A responsive design ensures that layouts, images, navigation menus, and typography remain easy to use regardless of the device being used. Beyond improving user experience, responsive websites contribute significantly to search engine optimization because search engines prioritize mobile-friendly content. Businesses that fail to optimize their websites for smaller screens risk losing customers who expect fast-loading and visually appealing experiences. Modern CSS technologies such as Flexbox, Grid, and media queries make it easier than ever for developers to build adaptive layouts without maintaining separate mobile websites. Performance optimization is equally important, as responsive websites should deliver compressed images, efficient code, and fast loading times. Accessibility should also be considered by ensuring readable fonts, proper color contrast, and keyboard navigation support. As new devices continue to emerge, responsive design remains a future-proof approach that reduces maintenance costs while delivering consistent branding across platforms. Investing in responsive web development ultimately leads to higher customer satisfaction, improved conversion rates, and stronger online visibility. Whether creating a personal portfolio, an e-commerce platform, or a business website, responsive design should be treated as a core principle rather than an optional feature.",
+      "createdAt": 1783441544000,
+      "updatedAt": 1783441571000,
+      "archive": false
+    }
+  },
+  {
+    "id": 22,
+    "correction": "Thank you for submitting your poem. Please review it for grammar, spelling, and punctuation errors while preserving its poetic style. A few minor corrections will improve its readability without changing its meaning.",
+    "contentId": 25,
+    "contentType": "poem",
+    "user": {
+      "name": "arthur king",
+      "username": "arthur_k",
+      "joinedAt": 1783382400000,
+      "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together."
+    },
+    "deadline": 1783752960000,
+    "updatedAt": 1783441571000,
+    "status": "declined",
+    "correctionContent": {
+      "title": "The Lantern of Kindness",
+      "description": null,
+      "content": "Imagine a small lantern glowing warmly on a quiet evening path, offering light to every traveler without asking for anything in return. Its flame is not fueled by oil alone but by kindness, compassion, and generosity shared between hearts. Every smile offered to a stranger becomes another spark within its gentle glow. Every helping hand strengthens its light against the darkness of uncertainty. The lantern shines brightest not because it is large, but because it refuses to stop illuminating the way for others. Along life's winding roads, people may stumble, lose direction, or become discouraged by unexpected storms. Yet even the smallest light can restore hope when all else seems uncertain. Kindness spreads quietly, much like the lantern's glow reaching farther than its humble size suggests. A single encouraging word may inspire courage that lasts a lifetime. One thoughtful action can begin a chain of goodness extending far beyond imagination. The lantern reminds us that true greatness is measured not by wealth or power, but by the warmth we bring into the lives of others. As one traveler lights another lantern, the darkness slowly gives way to countless shining lights. Together they transform lonely paths into welcoming journeys, proving that compassion has the remarkable power to brighten the entire world.",
+      "createdAt": 1783441547000,
+      "updatedAt": 1783441571000,
+      "archive": true
+    }
+  },
+  {
+    "id": 23,
+    "correction": "Your poem has a beautiful concept, but the flow between several verses could be improved. Please revise the line arrangement and rhythm to create a smoother reading experience before resubmitting.",
+    "contentId": 23,
+    "contentType": "poem",
+    "user": {
+      "name": "arthur king",
+      "username": "arthur_k",
+      "joinedAt": 1783382400000,
+      "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together."
+    },
+    "deadline": 1784084161000,
+    "updatedAt": 1783441571000,
+    "status": "corrected",
+    "correctionContent": {
+      "title": "The Mountain's Silent Promise",
+      "description": null,
+      "content": "Far beyond the busy cities stands the ancient mountain, watching generations come and go with timeless patience. Its rocky cliffs have witnessed countless sunrises, storms, and silent winters without ever losing their quiet strength. Every traveler who begins the climb carries different dreams, fears, and hopes, yet the mountain welcomes each one without judgment. The winding trails demand effort, perseverance, and courage, teaching lessons that no classroom could ever fully explain. Along the journey, sparkling streams offer refreshment while gentle breezes cool the weary soul. Wildflowers bloom between weathered stones, proving that beauty often grows in the most unexpected places. As the path grows steeper, every step becomes more meaningful, and every breath carries greater determination. Finally reaching the summit reveals a breathtaking horizon stretching endlessly in every direction. From such heights, worries appear smaller, and gratitude grows larger than fear. The mountain whispers no words, yet its silence speaks of resilience, patience, and unwavering purpose. It reminds every climber that greatness is earned one careful step at a time, never through shortcuts or haste. Long after the descent begins, the strength discovered upon the mountain continues to live within the heart, guiding future journeys with confidence and quiet hope.",
+      "createdAt": 1783441546000,
+      "updatedAt": 1783441571000,
+      "archive": false
+    }
+  },
+  {
+    "id": 24,
+    "correction": "We've reviewed your poem and recommend a few revisions before publication. Please refine the wording, remove any repetitive lines, and ensure the formatting and stanza breaks are consistent throughout the poem.",
+    "contentId": 26,
+    "contentType": "poem",
+    "user": {
+      "name": "rafael watson",
+      "username": "rafael_wat",
+      "joinedAt": 1783382400000,
+      "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect."
+    },
+    "deadline": 1783749361000,
+    "updatedAt": 1783441571000,
+    "status": "corrected",
+    "correctionContent": {
+      "title": "The Song of the Rain",
+      "description": null,
+      "content": "The rain arrives without a trumpet's call, yet every rooftop greets its gentle rhythm. Tiny droplets descend from silver clouds, stitching together the sky and earth with invisible threads of wonder. They kiss the leaves, awaken sleeping seeds, and wash away the dust of yesterday's hurried footsteps. Every puddle becomes a mirror reflecting pieces of the endless heavens above. Children laugh as they dance through the falling water, their joy echoing louder than distant thunder. Trees stretch their branches in quiet gratitude, drinking deeply from nature's generous gift. The rivers swell with renewed purpose, carrying stories from mountain peaks to waiting oceans. Even the smallest flower stands taller after the rain has passed, wearing sparkling jewels upon its petals. Storms may arrive with restless winds, but they always leave behind cleaner skies and brighter mornings. The rain teaches patience, reminding us that growth often begins beneath dark clouds. It whispers that tears are not always signs of sorrow; sometimes they are simply the beginning of healing. As the final drops disappear into the waiting earth, a rainbow quietly stretches across the horizon, celebrating hope after uncertainty. Every rainfall becomes a gentle promise that life continues, seasons change, and beauty often arrives disguised as an ordinary storm.",
+      "createdAt": 1783441548000,
+      "updatedAt": 1783441572000,
+      "archive": false
+    }
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "id": 24,
+    "correction": "We've reviewed your poem and recommend a few revisions before publication. Please refine the wording, remove any repetitive lines, and ensure the formatting and stanza breaks are consistent throughout the poem.",
+    "contentId": 26,
+    "contentType": "poem",
+    "user": {
+      "name": "rafael watson",
+      "username": "rafael_wat",
+      "joinedAt": 1783382400000,
+      "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect."
+    },
+    "deadline": 1783749361000,
+    "updatedAt": 1783441571000,
+    "status": "corrected",
+    "correctionContent": {
+      "title": "The Song of the Rain",
+      "description": null,
+      "content": "The rain arrives without a trumpet's call, yet every rooftop greets its gentle rhythm. Tiny droplets descend from silver clouds, stitching together the sky and earth with invisible threads of wonder. They kiss the leaves, awaken sleeping seeds, and wash away the dust of yesterday's hurried footsteps. Every puddle becomes a mirror reflecting pieces of the endless heavens above. Children laugh as they dance through the falling water, their joy echoing louder than distant thunder. Trees stretch their branches in quiet gratitude, drinking deeply from nature's generous gift. The rivers swell with renewed purpose, carrying stories from mountain peaks to waiting oceans. Even the smallest flower stands taller after the rain has passed, wearing sparkling jewels upon its petals. Storms may arrive with restless winds, but they always leave behind cleaner skies and brighter mornings. The rain teaches patience, reminding us that growth often begins beneath dark clouds. It whispers that tears are not always signs of sorrow; sometimes they are simply the beginning of healing. As the final drops disappear into the waiting earth, a rainbow quietly stretches across the horizon, celebrating hope after uncertainty. Every rainfall becomes a gentle promise that life continues, seasons change, and beauty often arrives disguised as an ordinary storm.",
+      "createdAt": 1783441548000,
+      "updatedAt": 1783441572000,
+      "archive": false
+    }
+  }
+]

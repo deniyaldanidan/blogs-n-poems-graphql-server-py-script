@@ -1,0 +1,1084 @@
+{
+  "getMyLikedBlogs": [
+    {
+      "id": "15",
+      "title": "A Beginner's Guide to REST APIs",
+      "description": "Understand what REST APIs are, how they work, and why they are essential in modern application development.",
+      "content": "REST APIs have become the standard method for communication between applications over the internet. REST, which stands for Representational State Transfer, defines a set of architectural principles for designing web services that are scalable, maintainable, and easy to understand. A REST API allows clients, such as web browsers or mobile applications, to send HTTP requests to servers using methods like GET, POST, PUT, PATCH, and DELETE. These requests typically exchange data in JSON format, making integration simple across different programming languages and platforms. Proper API design includes meaningful endpoint naming, consistent response structures, appropriate status codes, authentication, validation, and comprehensive documentation. REST APIs enable frontend and backend teams to work independently while allowing multiple applications to reuse the same backend services. As businesses increasingly adopt microservices and cloud-native architectures, understanding REST API design has become an essential skill for software developers. Whether building an e-commerce platform, social media application, or enterprise software, REST APIs provide the communication layer that connects different components into a cohesive system.",
+      "createdAt": 1783441543000,
+      "updatedAt": 1783441570000,
+      "author": {
+        "name": "alwin marwin",
+        "username": "alwin_",
+        "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+        "joinedAt": 1783382400000
+      },
+      "likes": 1,
+      "comments": [
+        {
+          "id": 44,
+          "blogId": 15,
+          "commentedBy": {
+            "name": "alwin marwin",
+            "username": "alwin_",
+            "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "This was a high-quality blog post with meaningful information throughout. I look forward to reading more content from this series.",
+          "createdAt": 1783441598000,
+          "updatedAt": 1783441598000
+        },
+        {
+          "id": 53,
+          "blogId": 15,
+          "commentedBy": {
+            "name": "alwin marwin",
+            "username": "alwin_",
+            "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "I learned something new from this article today. Thank you for taking the time to write such detailed and useful content.",
+          "createdAt": 1783441600000,
+          "updatedAt": 1783441600000
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "title": "How DevOps Improves Software Development",
+      "description": "Discover how DevOps practices help teams deliver software faster with greater reliability and collaboration.",
+      "content": "DevOps is a software development culture that bridges the gap between development and operations teams. Instead of treating development and deployment as separate processes, DevOps encourages collaboration, automation, and continuous improvement throughout the software lifecycle. Continuous Integration (CI) allows developers to merge code frequently while automated testing verifies functionality before deployment. Continuous Deployment (CD) further automates software releases, enabling organizations to deliver updates quickly and reliably. Infrastructure as Code allows servers and cloud resources to be managed through version-controlled configuration files, reducing manual errors and improving consistency across environments. Monitoring and observability tools provide valuable insights into application performance, helping teams identify and resolve issues before they impact users. DevOps also emphasizes security through DevSecOps practices, integrating vulnerability scanning and compliance checks into development pipelines. Organizations that successfully adopt DevOps often experience faster release cycles, improved software quality, greater system reliability, and enhanced collaboration among cross-functional teams. As cloud computing and automation continue to advance, DevOps remains a critical methodology for building modern, scalable software systems.",
+      "createdAt": 1783441543000,
+      "updatedAt": 1783441543000,
+      "author": {
+        "name": "alwin marwin",
+        "username": "alwin_",
+        "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+        "joinedAt": 1783382400000
+      },
+      "likes": 1,
+      "comments": [
+        {
+          "id": 41,
+          "blogId": 17,
+          "commentedBy": {
+            "name": "alwin marwin",
+            "username": "alwin_",
+            "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "I learned something new from this article today. Thank you for taking the time to write such detailed and useful content.",
+          "createdAt": 1783441597000,
+          "updatedAt": 1783441597000
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "title": "Why Responsive Web Design Matters More Than Ever",
+      "description": "Learn why responsive web design is essential for modern websites and how it improves user experience across all devices.",
+      "content": "Responsive web design has become a fundamental requirement for creating successful websites in today's digital landscape. With users accessing websites from smartphones, tablets, laptops, and desktop computers, a website must adapt seamlessly to different screen sizes and resolutions. A responsive design ensures that layouts, images, navigation menus, and typography remain easy to use regardless of the device being used. Beyond improving user experience, responsive websites contribute significantly to search engine optimization because search engines prioritize mobile-friendly content. Businesses that fail to optimize their websites for smaller screens risk losing customers who expect fast-loading and visually appealing experiences. Modern CSS technologies such as Flexbox, Grid, and media queries make it easier than ever for developers to build adaptive layouts without maintaining separate mobile websites. Performance optimization is equally important, as responsive websites should deliver compressed images, efficient code, and fast loading times. Accessibility should also be considered by ensuring readable fonts, proper color contrast, and keyboard navigation support. As new devices continue to emerge, responsive design remains a future-proof approach that reduces maintenance costs while delivering consistent branding across platforms. Investing in responsive web development ultimately leads to higher customer satisfaction, improved conversion rates, and stronger online visibility. Whether creating a personal portfolio, an e-commerce platform, or a business website, responsive design should be treated as a core principle rather than an optional feature.",
+      "createdAt": 1783441544000,
+      "updatedAt": 1783441571000,
+      "author": {
+        "name": "arthur king",
+        "username": "arthur_k",
+        "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+        "joinedAt": 1783382400000
+      },
+      "likes": 1,
+      "comments": [
+        {
+          "id": 46,
+          "blogId": 19,
+          "commentedBy": {
+            "name": "cindy cole",
+            "username": "cindy_cole",
+            "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "This was a fantastic read from start to finish. I really enjoyed the way the ideas were explained in a simple and engaging manner.",
+          "createdAt": 1783441598000,
+          "updatedAt": 1783441598000
+        },
+        {
+          "id": 48,
+          "blogId": 19,
+          "commentedBy": {
+            "name": "Mr Admin",
+            "username": "mr.admin_",
+            "about": "Welcome to our community! I'm the platform administrator, responsible for maintaining a safe, respectful, and engaging environment for everyone. I oversee content moderation, manage platform features, support our writers and readers, and work to ensure the community remains welcoming, creative, and enjoyable for all.",
+            "joinedAt": 1781568000000
+          },
+          "commentContent": "This was a fantastic read from start to finish. I really enjoyed the way the ideas were explained in a simple and engaging manner.",
+          "createdAt": 1783441599000,
+          "updatedAt": 1783441599000
+        },
+        {
+          "id": 50,
+          "blogId": 19,
+          "commentedBy": {
+            "name": "rafael watson",
+            "username": "rafael_wat",
+            "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "I learned something new from this article today. Thank you for taking the time to write such detailed and useful content.",
+          "createdAt": 1783441599000,
+          "updatedAt": 1783441599000
+        },
+        {
+          "id": 52,
+          "blogId": 19,
+          "commentedBy": {
+            "name": "rafael watson",
+            "username": "rafael_wat",
+            "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "This is one of the better articles I've read on this topic recently. The content was organized well and provided real value.",
+          "createdAt": 1783441600000,
+          "updatedAt": 1783441600000
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "title": "Getting Started with Cloud Computing",
+      "description": "An introduction to cloud computing, its benefits, deployment models, and why businesses are embracing the cloud.",
+      "content": "Cloud computing has transformed the way individuals and organizations store, manage, and process data. Instead of relying solely on physical servers located within company offices, businesses can rent computing resources over the internet from cloud service providers. This approach reduces upfront infrastructure costs while offering scalability, reliability, and flexibility. The three primary service models are Infrastructure as a Service, Platform as a Service, and Software as a Service. Each model provides different levels of control and management depending on business needs. Organizations can choose between public, private, hybrid, or multi-cloud deployment strategies based on security requirements and operational goals. Cloud computing also enables remote collaboration by allowing employees to access applications and files securely from anywhere with an internet connection. Features such as automated backups, disaster recovery, and elastic resource allocation help organizations improve resilience while minimizing downtime. Security remains a shared responsibility between cloud providers and customers, making proper identity management, encryption, and monitoring essential. As cloud technologies continue to evolve, businesses are increasingly integrating artificial intelligence, serverless computing, and container orchestration into their cloud environments. Understanding cloud computing has become a valuable skill for developers, IT professionals, and business leaders alike. Organizations that successfully adopt cloud solutions often gain improved operational efficiency, faster product development, and greater agility in responding to changing market demands.",
+      "createdAt": 1783441544000,
+      "updatedAt": 1783441570000,
+      "author": {
+        "name": "arthur king",
+        "username": "arthur_k",
+        "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+        "joinedAt": 1783382400000
+      },
+      "likes": 5,
+      "comments": [
+        {
+          "id": 34,
+          "blogId": 20,
+          "commentedBy": {
+            "name": "cindy cole",
+            "username": "cindy_cole",
+            "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "Fantastic article with plenty of useful insights. I especially liked how the key points were explained in a straightforward manner.",
+          "createdAt": 1783441595000,
+          "updatedAt": 1783441595000
+        },
+        {
+          "id": 36,
+          "blogId": 20,
+          "commentedBy": {
+            "name": "arthur king",
+            "username": "arthur_k",
+            "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "I appreciate how thoroughly this topic was covered. The information was presented in a way that kept me interested until the end.",
+          "createdAt": 1783441596000,
+          "updatedAt": 1783441596000
+        },
+        {
+          "id": 38,
+          "blogId": 20,
+          "commentedBy": {
+            "name": "alwin marwin",
+            "username": "alwin_",
+            "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "Your writing makes complex topics feel approachable. I found this post informative, engaging, and worth sharing with others.",
+          "createdAt": 1783441596000,
+          "updatedAt": 1783441596000
+        },
+        {
+          "id": 40,
+          "blogId": 20,
+          "commentedBy": {
+            "name": "amara love",
+            "username": "amaralove",
+            "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "This was a high-quality blog post with meaningful information throughout. I look forward to reading more content from this series.",
+          "createdAt": 1783441597000,
+          "updatedAt": 1783441597000
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "title": "The Importance of Cybersecurity in the Digital Age",
+      "description": "Explore why cybersecurity is critical for individuals and organizations in an increasingly connected world.",
+      "content": "Cybersecurity has become one of the most important aspects of modern technology as digital systems continue to expand across every industry. Individuals and organizations rely on computers, smartphones, cloud services, and online platforms to store valuable information and conduct daily operations. This increased connectivity also creates opportunities for cybercriminals to exploit vulnerabilities through phishing attacks, ransomware, malware, and data breaches. Protecting digital assets requires a combination of technical solutions, employee awareness, and strong security policies. Organizations should implement multi-factor authentication, regularly update software, encrypt sensitive data, and continuously monitor their networks for suspicious activity. Security awareness training plays an equally important role because human error remains one of the leading causes of successful cyberattacks. Businesses should establish incident response plans to quickly detect, contain, and recover from security incidents while minimizing operational disruption. Governments and international organizations continue developing cybersecurity frameworks to strengthen digital resilience and protect critical infrastructure. Emerging technologies such as artificial intelligence are helping security teams identify threats more quickly, although attackers are also using advanced tools to create increasingly sophisticated attacks. As digital transformation accelerates, cybersecurity should be viewed as an ongoing process rather than a one-time investment. Building a culture of security, adopting best practices, and continuously improving defenses will help individuals and organizations reduce risk while maintaining trust in an increasingly connected world.",
+      "createdAt": 1783441545000,
+      "updatedAt": 1783441545000,
+      "author": {
+        "name": "arthur king",
+        "username": "arthur_k",
+        "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+        "joinedAt": 1783382400000
+      },
+      "likes": 3,
+      "comments": [
+        {
+          "id": 33,
+          "blogId": 21,
+          "commentedBy": {
+            "name": "cindy cole",
+            "username": "cindy_cole",
+            "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "This article answered several questions I had. The explanations were concise while still covering the important details.",
+          "createdAt": 1783441595000,
+          "updatedAt": 1783441595000
+        },
+        {
+          "id": 37,
+          "blogId": 21,
+          "commentedBy": {
+            "name": "amara love",
+            "username": "amaralove",
+            "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "This article answered several questions I had. The explanations were concise while still covering the important details.",
+          "createdAt": 1783441596000,
+          "updatedAt": 1783441596000
+        },
+        {
+          "id": 43,
+          "blogId": 21,
+          "commentedBy": {
+            "name": "cindy cole",
+            "username": "cindy_cole",
+            "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "Excellent blog post with clear explanations and practical insights. Looking forward to reading more articles like this in the future.",
+          "createdAt": 1783441598000,
+          "updatedAt": 1783441598000
+        },
+        {
+          "id": 47,
+          "blogId": 21,
+          "commentedBy": {
+            "name": "amara love",
+            "username": "amaralove",
+            "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "The writing style made this article very enjoyable to read. I appreciate the practical advice and thoughtful examples throughout the post.",
+          "createdAt": 1783441599000,
+          "updatedAt": 1783441599000
+        },
+        {
+          "id": 49,
+          "blogId": 21,
+          "commentedBy": {
+            "name": "Mr Admin",
+            "username": "mr.admin_",
+            "about": "Welcome to our community! I'm the platform administrator, responsible for maintaining a safe, respectful, and engaging environment for everyone. I oversee content moderation, manage platform features, support our writers and readers, and work to ensure the community remains welcoming, creative, and enjoyable for all.",
+            "joinedAt": 1781568000000
+          },
+          "commentContent": "I appreciate how thoroughly this topic was covered. The information was presented in a way that kept me interested until the end.",
+          "createdAt": 1783441599000,
+          "updatedAt": 1783441599000
+        },
+        {
+          "id": 54,
+          "blogId": 21,
+          "commentedBy": {
+            "name": "Mr Admin",
+            "username": "mr.admin_",
+            "about": "Welcome to our community! I'm the platform administrator, responsible for maintaining a safe, respectful, and engaging environment for everyone. I oversee content moderation, manage platform features, support our writers and readers, and work to ensure the community remains welcoming, creative, and enjoyable for all.",
+            "joinedAt": 1781568000000
+          },
+          "commentContent": "I appreciate the effort that went into creating this post. It was informative, well-structured, and easy to follow.",
+          "createdAt": 1783441601000,
+          "updatedAt": 1783441601000
+        }
+      ]
+    }
+  ],
+  "getMyLikedPoems": [
+    {
+      "id": "18",
+      "title": "Whispers of the Morning",
+      "content": "When dawn arrives with painted skies, the silent world begins to wake. Gentle rays of golden light stretch across the hills, touching every leaf with warmth and hope. The birds sing songs that echo through the trees, reminding every heart that each sunrise brings another chance to dream. Tiny drops of dew sparkle like diamonds upon the grass, reflecting a thousand tiny worlds within their crystal embrace. The breeze dances softly through blooming flowers, carrying the fragrance of jasmine and roses into the waiting air. Every step upon the earth feels lighter as the morning whispers promises of new beginnings. Mountains stand proudly beneath the heavens while rivers continue their endless journey toward the sea. Clouds drift lazily across the endless blue, painting stories that disappear before they are fully told. Nature asks for nothing except quiet admiration, offering beauty freely to every wandering soul. Even the smallest flower reaches toward the sunlight without fear, teaching courage through silent determination. The morning reminds us that darkness is never permanent, for light patiently waits beyond every horizon. Hope grows like seeds beneath the soil, invisible until the perfect moment arrives. Let your heart welcome each sunrise with gratitude, embracing both yesterday's lessons and tomorrow's possibilities. For every new morning carries unseen miracles, waiting for eyes willing to notice and hearts willing to believe.",
+      "createdAt": 1783441545000,
+      "updatedAt": 1783441545000,
+      "author": {
+        "name": "amara love",
+        "username": "amaralove",
+        "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+        "joinedAt": 1783382400000
+      },
+      "likes": 1,
+      "comments": [
+        {
+          "id": 34,
+          "poemId": 18,
+          "commentedBy": {
+            "name": "arthur king",
+            "username": "arthur_k",
+            "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "I admire how effortlessly this poem blends imagination with emotion. It was a joy to read from the first line to the last.",
+          "createdAt": 1783441601000,
+          "updatedAt": 1783441601000
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "title": "The Song of the Rain",
+      "content": "The rain arrives without a trumpet's call, yet every rooftop greets its gentle rhythm. Tiny droplets descend from silver clouds, stitching together the sky and earth with invisible threads of wonder. They kiss the leaves, awaken sleeping seeds, and wash away the dust of yesterday's hurried footsteps. Every puddle becomes a mirror reflecting pieces of the endless heavens above. Children laugh as they dance through the falling water, their joy echoing louder than distant thunder. Trees stretch their branches in quiet gratitude, drinking deeply from nature's generous gift. The rivers swell with renewed purpose, carrying stories from mountain peaks to waiting oceans. Even the smallest flower stands taller after the rain has passed, wearing sparkling jewels upon its petals. Storms may arrive with restless winds, but they always leave behind cleaner skies and brighter mornings. The rain teaches patience, reminding us that growth often begins beneath dark clouds. It whispers that tears are not always signs of sorrow; sometimes they are simply the beginning of healing. As the final drops disappear into the waiting earth, a rainbow quietly stretches across the horizon, celebrating hope after uncertainty. Every rainfall becomes a gentle promise that life continues, seasons change, and beauty often arrives disguised as an ordinary storm.",
+      "createdAt": 1783441548000,
+      "updatedAt": 1783441572000,
+      "author": {
+        "name": "rafael watson",
+        "username": "rafael_wat",
+        "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+        "joinedAt": 1783382400000
+      },
+      "likes": 2,
+      "comments": [
+        {
+          "id": 47,
+          "poemId": 26,
+          "commentedBy": {
+            "name": "Mr Admin",
+            "username": "mr.admin_",
+            "about": "Welcome to our community! I'm the platform administrator, responsible for maintaining a safe, respectful, and engaging environment for everyone. I oversee content moderation, manage platform features, support our writers and readers, and work to ensure the community remains welcoming, creative, and enjoyable for all.",
+            "joinedAt": 1781568000000
+          },
+          "commentContent": "I really connected with the emotions expressed in this poem. The ending was especially powerful and left a lasting impression on me.",
+          "createdAt": 1783441606000,
+          "updatedAt": 1783441606000
+        },
+        {
+          "id": 52,
+          "poemId": 26,
+          "commentedBy": {
+            "name": "amara love",
+            "username": "amaralove",
+            "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "This poem painted such vivid images in my mind. Every line carried a gentle beauty that stayed with me even after I finished reading.",
+          "createdAt": 1783441607000,
+          "updatedAt": 1783441607000
+        },
+        {
+          "id": 58,
+          "poemId": 26,
+          "commentedBy": {
+            "name": "amara love",
+            "username": "amaralove",
+            "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "I admire how effortlessly this poem blends imagination with emotion. It was a joy to read from the first line to the last.",
+          "createdAt": 1783441609000,
+          "updatedAt": 1783441609000
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "title": "The Traveler's Path",
+      "content": "A winding road stretches beyond the horizon, inviting every traveler to follow its uncertain curves with hopeful eyes. Each step carries the weight of yesterday's lessons and the promise of tomorrow's discoveries. Mountains rise as challenges, yet they also offer breathtaking views to those who continue climbing. Rivers cross the path, teaching flexibility instead of resistance. Forests provide shade during moments of weariness, while open meadows remind the heart to celebrate simple joys. Along the journey, strangers become friends and quiet conversations become treasured memories. Every sunrise marks another beginning, every sunset another chapter gently closing behind. The traveler learns that destinations are meaningful, but the path itself shapes the soul far more deeply. Mistakes become guides instead of burdens, revealing stronger directions hidden beneath disappointment. Every storm eventually reveals clearer skies, and every difficult climb strengthens tired legs for greater adventures ahead. Birds soar freely overhead, encouraging the wandering spirit to trust unseen winds. Even when the road disappears beyond distant hills, faith continues one step at a time. The traveler finally understands that life's greatest treasure is not arriving first but walking with curiosity, kindness, resilience, and gratitude through every season the journey unfolds.",
+      "createdAt": 1783441549000,
+      "updatedAt": 1783441549000,
+      "author": {
+        "name": "rafael watson",
+        "username": "rafael_wat",
+        "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+        "joinedAt": 1783382400000
+      },
+      "likes": 2,
+      "comments": [
+        {
+          "id": 35,
+          "poemId": 28,
+          "commentedBy": {
+            "name": "amara love",
+            "username": "amaralove",
+            "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "This poem painted such vivid images in my mind. Every line carried a gentle beauty that stayed with me even after I finished reading.",
+          "createdAt": 1783441601000,
+          "updatedAt": 1783441601000
+        },
+        {
+          "id": 36,
+          "poemId": 28,
+          "commentedBy": {
+            "name": "amara love",
+            "username": "amaralove",
+            "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "I truly enjoyed the emotions woven throughout this poem. The words flowed naturally and created a peaceful, reflective atmosphere.",
+          "createdAt": 1783441602000,
+          "updatedAt": 1783441602000
+        },
+        {
+          "id": 38,
+          "poemId": 28,
+          "commentedBy": {
+            "name": "amara love",
+            "username": "amaralove",
+            "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "The verses have a calming and almost magical quality to them. Thank you for sharing such a meaningful and expressive piece.",
+          "createdAt": 1783441602000,
+          "updatedAt": 1783441602000
+        },
+        {
+          "id": 40,
+          "poemId": 28,
+          "commentedBy": {
+            "name": "rafael watson",
+            "username": "rafael_wat",
+            "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "The imagery in this poem is absolutely stunning. It creates a vivid journey that is both peaceful and emotionally uplifting.",
+          "createdAt": 1783441603000,
+          "updatedAt": 1783441603000
+        },
+        {
+          "id": 44,
+          "poemId": 28,
+          "commentedBy": {
+            "name": "alwin marwin",
+            "username": "alwin_",
+            "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "This is a wonderful poem filled with emotion, imagination, and elegance. Thank you for sharing such a heartfelt piece that encourages reflection and appreciation.",
+          "createdAt": 1783441605000,
+          "updatedAt": 1783441605000
+        }
+      ]
+    }
+  ],
+  "getMyBlogComments": [
+    {
+      "id": 30,
+      "blogId": 18,
+      "commentContent": "I appreciate the effort that went into creating this post. It was informative, well-structured, and easy to follow.",
+      "createdAt": 1783441594000,
+      "updatedAt": 1783441594000,
+      "blog": {
+        "id": "18",
+        "title": "The Future of Artificial Intelligence in Everyday Life",
+        "description": "Discover how artificial intelligence is transforming the way we work, communicate, and solve everyday problems.",
+        "content": "Artificial intelligence has rapidly evolved from a futuristic concept into a practical technology that influences nearly every aspect of modern life. Whether it is recommending movies on streaming platforms, assisting with navigation, filtering spam emails, or powering virtual assistants, AI has become an invisible yet essential part of our daily routines. Businesses are increasingly adopting AI to automate repetitive tasks, analyze large datasets, and improve customer experiences. Healthcare professionals use AI to assist with medical imaging and early disease detection, while financial institutions rely on machine learning to detect fraudulent transactions and manage risk. Education is also benefiting from personalized learning systems that adapt to the pace and style of individual students. Despite these advancements, AI presents challenges related to privacy, transparency, and job displacement. Organizations must ensure that AI systems are developed responsibly, minimizing bias and protecting user data. Governments and technology companies are working together to establish ethical guidelines and regulations that encourage innovation while safeguarding society. Looking ahead, AI will continue to expand into autonomous vehicles, robotics, smart cities, and scientific research. As the technology matures, success will depend not only on technical innovation but also on human collaboration. Developers, policymakers, educators, and businesses all have a role to play in shaping an AI-powered future that benefits everyone. Understanding AI is becoming an essential skill, not just for engineers but for anyone who wants to thrive in a digital world. By embracing continuous learning and responsible development, society can unlock the enormous potential of artificial intelligence while minimizing its risks.",
+        "createdAt": 1783441544000,
+        "updatedAt": 1783441544000,
+        "author": {
+          "name": "arthur king",
+          "username": "arthur_k",
+          "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+          "joinedAt": 1783382400000
+        },
+        "likes": 1,
+        "comments": [
+          {
+            "id": 30,
+            "blogId": 18,
+            "commentedBy": {
+              "name": "cindy cole",
+              "username": "cindy_cole",
+              "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "I appreciate the effort that went into creating this post. It was informative, well-structured, and easy to follow.",
+            "createdAt": 1783441594000,
+            "updatedAt": 1783441594000
+          },
+          {
+            "id": 42,
+            "blogId": 18,
+            "commentedBy": {
+              "name": "cindy cole",
+              "username": "cindy_cole",
+              "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "This topic has always interested me, and your perspective was refreshing. The examples made the concepts much easier to understand.",
+            "createdAt": 1783441597000,
+            "updatedAt": 1783441597000
+          }
+        ]
+      }
+    },
+    {
+      "id": 42,
+      "blogId": 18,
+      "commentContent": "This topic has always interested me, and your perspective was refreshing. The examples made the concepts much easier to understand.",
+      "createdAt": 1783441597000,
+      "updatedAt": 1783441597000,
+      "blog": {
+        "id": "18",
+        "title": "The Future of Artificial Intelligence in Everyday Life",
+        "description": "Discover how artificial intelligence is transforming the way we work, communicate, and solve everyday problems.",
+        "content": "Artificial intelligence has rapidly evolved from a futuristic concept into a practical technology that influences nearly every aspect of modern life. Whether it is recommending movies on streaming platforms, assisting with navigation, filtering spam emails, or powering virtual assistants, AI has become an invisible yet essential part of our daily routines. Businesses are increasingly adopting AI to automate repetitive tasks, analyze large datasets, and improve customer experiences. Healthcare professionals use AI to assist with medical imaging and early disease detection, while financial institutions rely on machine learning to detect fraudulent transactions and manage risk. Education is also benefiting from personalized learning systems that adapt to the pace and style of individual students. Despite these advancements, AI presents challenges related to privacy, transparency, and job displacement. Organizations must ensure that AI systems are developed responsibly, minimizing bias and protecting user data. Governments and technology companies are working together to establish ethical guidelines and regulations that encourage innovation while safeguarding society. Looking ahead, AI will continue to expand into autonomous vehicles, robotics, smart cities, and scientific research. As the technology matures, success will depend not only on technical innovation but also on human collaboration. Developers, policymakers, educators, and businesses all have a role to play in shaping an AI-powered future that benefits everyone. Understanding AI is becoming an essential skill, not just for engineers but for anyone who wants to thrive in a digital world. By embracing continuous learning and responsible development, society can unlock the enormous potential of artificial intelligence while minimizing its risks.",
+        "createdAt": 1783441544000,
+        "updatedAt": 1783441544000,
+        "author": {
+          "name": "arthur king",
+          "username": "arthur_k",
+          "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+          "joinedAt": 1783382400000
+        },
+        "likes": 1,
+        "comments": [
+          {
+            "id": 30,
+            "blogId": 18,
+            "commentedBy": {
+              "name": "cindy cole",
+              "username": "cindy_cole",
+              "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "I appreciate the effort that went into creating this post. It was informative, well-structured, and easy to follow.",
+            "createdAt": 1783441594000,
+            "updatedAt": 1783441594000
+          },
+          {
+            "id": 42,
+            "blogId": 18,
+            "commentedBy": {
+              "name": "cindy cole",
+              "username": "cindy_cole",
+              "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "This topic has always interested me, and your perspective was refreshing. The examples made the concepts much easier to understand.",
+            "createdAt": 1783441597000,
+            "updatedAt": 1783441597000
+          }
+        ]
+      }
+    },
+    {
+      "id": 46,
+      "blogId": 19,
+      "commentContent": "This was a fantastic read from start to finish. I really enjoyed the way the ideas were explained in a simple and engaging manner.",
+      "createdAt": 1783441598000,
+      "updatedAt": 1783441598000,
+      "blog": {
+        "id": "19",
+        "title": "Why Responsive Web Design Matters More Than Ever",
+        "description": "Learn why responsive web design is essential for modern websites and how it improves user experience across all devices.",
+        "content": "Responsive web design has become a fundamental requirement for creating successful websites in today's digital landscape. With users accessing websites from smartphones, tablets, laptops, and desktop computers, a website must adapt seamlessly to different screen sizes and resolutions. A responsive design ensures that layouts, images, navigation menus, and typography remain easy to use regardless of the device being used. Beyond improving user experience, responsive websites contribute significantly to search engine optimization because search engines prioritize mobile-friendly content. Businesses that fail to optimize their websites for smaller screens risk losing customers who expect fast-loading and visually appealing experiences. Modern CSS technologies such as Flexbox, Grid, and media queries make it easier than ever for developers to build adaptive layouts without maintaining separate mobile websites. Performance optimization is equally important, as responsive websites should deliver compressed images, efficient code, and fast loading times. Accessibility should also be considered by ensuring readable fonts, proper color contrast, and keyboard navigation support. As new devices continue to emerge, responsive design remains a future-proof approach that reduces maintenance costs while delivering consistent branding across platforms. Investing in responsive web development ultimately leads to higher customer satisfaction, improved conversion rates, and stronger online visibility. Whether creating a personal portfolio, an e-commerce platform, or a business website, responsive design should be treated as a core principle rather than an optional feature.",
+        "createdAt": 1783441544000,
+        "updatedAt": 1783441571000,
+        "author": {
+          "name": "arthur king",
+          "username": "arthur_k",
+          "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+          "joinedAt": 1783382400000
+        },
+        "likes": 1,
+        "comments": [
+          {
+            "id": 46,
+            "blogId": 19,
+            "commentedBy": {
+              "name": "cindy cole",
+              "username": "cindy_cole",
+              "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "This was a fantastic read from start to finish. I really enjoyed the way the ideas were explained in a simple and engaging manner.",
+            "createdAt": 1783441598000,
+            "updatedAt": 1783441598000
+          },
+          {
+            "id": 48,
+            "blogId": 19,
+            "commentedBy": {
+              "name": "Mr Admin",
+              "username": "mr.admin_",
+              "about": "Welcome to our community! I'm the platform administrator, responsible for maintaining a safe, respectful, and engaging environment for everyone. I oversee content moderation, manage platform features, support our writers and readers, and work to ensure the community remains welcoming, creative, and enjoyable for all.",
+              "joinedAt": 1781568000000
+            },
+            "commentContent": "This was a fantastic read from start to finish. I really enjoyed the way the ideas were explained in a simple and engaging manner.",
+            "createdAt": 1783441599000,
+            "updatedAt": 1783441599000
+          },
+          {
+            "id": 50,
+            "blogId": 19,
+            "commentedBy": {
+              "name": "rafael watson",
+              "username": "rafael_wat",
+              "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "I learned something new from this article today. Thank you for taking the time to write such detailed and useful content.",
+            "createdAt": 1783441599000,
+            "updatedAt": 1783441599000
+          },
+          {
+            "id": 52,
+            "blogId": 19,
+            "commentedBy": {
+              "name": "rafael watson",
+              "username": "rafael_wat",
+              "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "This is one of the better articles I've read on this topic recently. The content was organized well and provided real value.",
+            "createdAt": 1783441600000,
+            "updatedAt": 1783441600000
+          }
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "blogId": 20,
+      "commentContent": "Fantastic article with plenty of useful insights. I especially liked how the key points were explained in a straightforward manner.",
+      "createdAt": 1783441595000,
+      "updatedAt": 1783441595000,
+      "blog": {
+        "id": "20",
+        "title": "Getting Started with Cloud Computing",
+        "description": "An introduction to cloud computing, its benefits, deployment models, and why businesses are embracing the cloud.",
+        "content": "Cloud computing has transformed the way individuals and organizations store, manage, and process data. Instead of relying solely on physical servers located within company offices, businesses can rent computing resources over the internet from cloud service providers. This approach reduces upfront infrastructure costs while offering scalability, reliability, and flexibility. The three primary service models are Infrastructure as a Service, Platform as a Service, and Software as a Service. Each model provides different levels of control and management depending on business needs. Organizations can choose between public, private, hybrid, or multi-cloud deployment strategies based on security requirements and operational goals. Cloud computing also enables remote collaboration by allowing employees to access applications and files securely from anywhere with an internet connection. Features such as automated backups, disaster recovery, and elastic resource allocation help organizations improve resilience while minimizing downtime. Security remains a shared responsibility between cloud providers and customers, making proper identity management, encryption, and monitoring essential. As cloud technologies continue to evolve, businesses are increasingly integrating artificial intelligence, serverless computing, and container orchestration into their cloud environments. Understanding cloud computing has become a valuable skill for developers, IT professionals, and business leaders alike. Organizations that successfully adopt cloud solutions often gain improved operational efficiency, faster product development, and greater agility in responding to changing market demands.",
+        "createdAt": 1783441544000,
+        "updatedAt": 1783441570000,
+        "author": {
+          "name": "arthur king",
+          "username": "arthur_k",
+          "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+          "joinedAt": 1783382400000
+        },
+        "likes": 5,
+        "comments": [
+          {
+            "id": 34,
+            "blogId": 20,
+            "commentedBy": {
+              "name": "cindy cole",
+              "username": "cindy_cole",
+              "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "Fantastic article with plenty of useful insights. I especially liked how the key points were explained in a straightforward manner.",
+            "createdAt": 1783441595000,
+            "updatedAt": 1783441595000
+          },
+          {
+            "id": 36,
+            "blogId": 20,
+            "commentedBy": {
+              "name": "arthur king",
+              "username": "arthur_k",
+              "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "I appreciate how thoroughly this topic was covered. The information was presented in a way that kept me interested until the end.",
+            "createdAt": 1783441596000,
+            "updatedAt": 1783441596000
+          },
+          {
+            "id": 38,
+            "blogId": 20,
+            "commentedBy": {
+              "name": "alwin marwin",
+              "username": "alwin_",
+              "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "Your writing makes complex topics feel approachable. I found this post informative, engaging, and worth sharing with others.",
+            "createdAt": 1783441596000,
+            "updatedAt": 1783441596000
+          },
+          {
+            "id": 40,
+            "blogId": 20,
+            "commentedBy": {
+              "name": "amara love",
+              "username": "amaralove",
+              "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "This was a high-quality blog post with meaningful information throughout. I look forward to reading more content from this series.",
+            "createdAt": 1783441597000,
+            "updatedAt": 1783441597000
+          }
+        ]
+      }
+    },
+    {
+      "id": 33,
+      "blogId": 21,
+      "commentContent": "This article answered several questions I had. The explanations were concise while still covering the important details.",
+      "createdAt": 1783441595000,
+      "updatedAt": 1783441595000,
+      "blog": {
+        "id": "21",
+        "title": "The Importance of Cybersecurity in the Digital Age",
+        "description": "Explore why cybersecurity is critical for individuals and organizations in an increasingly connected world.",
+        "content": "Cybersecurity has become one of the most important aspects of modern technology as digital systems continue to expand across every industry. Individuals and organizations rely on computers, smartphones, cloud services, and online platforms to store valuable information and conduct daily operations. This increased connectivity also creates opportunities for cybercriminals to exploit vulnerabilities through phishing attacks, ransomware, malware, and data breaches. Protecting digital assets requires a combination of technical solutions, employee awareness, and strong security policies. Organizations should implement multi-factor authentication, regularly update software, encrypt sensitive data, and continuously monitor their networks for suspicious activity. Security awareness training plays an equally important role because human error remains one of the leading causes of successful cyberattacks. Businesses should establish incident response plans to quickly detect, contain, and recover from security incidents while minimizing operational disruption. Governments and international organizations continue developing cybersecurity frameworks to strengthen digital resilience and protect critical infrastructure. Emerging technologies such as artificial intelligence are helping security teams identify threats more quickly, although attackers are also using advanced tools to create increasingly sophisticated attacks. As digital transformation accelerates, cybersecurity should be viewed as an ongoing process rather than a one-time investment. Building a culture of security, adopting best practices, and continuously improving defenses will help individuals and organizations reduce risk while maintaining trust in an increasingly connected world.",
+        "createdAt": 1783441545000,
+        "updatedAt": 1783441545000,
+        "author": {
+          "name": "arthur king",
+          "username": "arthur_k",
+          "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+          "joinedAt": 1783382400000
+        },
+        "likes": 3,
+        "comments": [
+          {
+            "id": 33,
+            "blogId": 21,
+            "commentedBy": {
+              "name": "cindy cole",
+              "username": "cindy_cole",
+              "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "This article answered several questions I had. The explanations were concise while still covering the important details.",
+            "createdAt": 1783441595000,
+            "updatedAt": 1783441595000
+          },
+          {
+            "id": 37,
+            "blogId": 21,
+            "commentedBy": {
+              "name": "amara love",
+              "username": "amaralove",
+              "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "This article answered several questions I had. The explanations were concise while still covering the important details.",
+            "createdAt": 1783441596000,
+            "updatedAt": 1783441596000
+          },
+          {
+            "id": 43,
+            "blogId": 21,
+            "commentedBy": {
+              "name": "cindy cole",
+              "username": "cindy_cole",
+              "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "Excellent blog post with clear explanations and practical insights. Looking forward to reading more articles like this in the future.",
+            "createdAt": 1783441598000,
+            "updatedAt": 1783441598000
+          },
+          {
+            "id": 47,
+            "blogId": 21,
+            "commentedBy": {
+              "name": "amara love",
+              "username": "amaralove",
+              "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "The writing style made this article very enjoyable to read. I appreciate the practical advice and thoughtful examples throughout the post.",
+            "createdAt": 1783441599000,
+            "updatedAt": 1783441599000
+          },
+          {
+            "id": 49,
+            "blogId": 21,
+            "commentedBy": {
+              "name": "Mr Admin",
+              "username": "mr.admin_",
+              "about": "Welcome to our community! I'm the platform administrator, responsible for maintaining a safe, respectful, and engaging environment for everyone. I oversee content moderation, manage platform features, support our writers and readers, and work to ensure the community remains welcoming, creative, and enjoyable for all.",
+              "joinedAt": 1781568000000
+            },
+            "commentContent": "I appreciate how thoroughly this topic was covered. The information was presented in a way that kept me interested until the end.",
+            "createdAt": 1783441599000,
+            "updatedAt": 1783441599000
+          },
+          {
+            "id": 54,
+            "blogId": 21,
+            "commentedBy": {
+              "name": "Mr Admin",
+              "username": "mr.admin_",
+              "about": "Welcome to our community! I'm the platform administrator, responsible for maintaining a safe, respectful, and engaging environment for everyone. I oversee content moderation, manage platform features, support our writers and readers, and work to ensure the community remains welcoming, creative, and enjoyable for all.",
+              "joinedAt": 1781568000000
+            },
+            "commentContent": "I appreciate the effort that went into creating this post. It was informative, well-structured, and easy to follow.",
+            "createdAt": 1783441601000,
+            "updatedAt": 1783441601000
+          }
+        ]
+      }
+    },
+    {
+      "id": 43,
+      "blogId": 21,
+      "commentContent": "Excellent blog post with clear explanations and practical insights. Looking forward to reading more articles like this in the future.",
+      "createdAt": 1783441598000,
+      "updatedAt": 1783441598000,
+      "blog": {
+        "id": "21",
+        "title": "The Importance of Cybersecurity in the Digital Age",
+        "description": "Explore why cybersecurity is critical for individuals and organizations in an increasingly connected world.",
+        "content": "Cybersecurity has become one of the most important aspects of modern technology as digital systems continue to expand across every industry. Individuals and organizations rely on computers, smartphones, cloud services, and online platforms to store valuable information and conduct daily operations. This increased connectivity also creates opportunities for cybercriminals to exploit vulnerabilities through phishing attacks, ransomware, malware, and data breaches. Protecting digital assets requires a combination of technical solutions, employee awareness, and strong security policies. Organizations should implement multi-factor authentication, regularly update software, encrypt sensitive data, and continuously monitor their networks for suspicious activity. Security awareness training plays an equally important role because human error remains one of the leading causes of successful cyberattacks. Businesses should establish incident response plans to quickly detect, contain, and recover from security incidents while minimizing operational disruption. Governments and international organizations continue developing cybersecurity frameworks to strengthen digital resilience and protect critical infrastructure. Emerging technologies such as artificial intelligence are helping security teams identify threats more quickly, although attackers are also using advanced tools to create increasingly sophisticated attacks. As digital transformation accelerates, cybersecurity should be viewed as an ongoing process rather than a one-time investment. Building a culture of security, adopting best practices, and continuously improving defenses will help individuals and organizations reduce risk while maintaining trust in an increasingly connected world.",
+        "createdAt": 1783441545000,
+        "updatedAt": 1783441545000,
+        "author": {
+          "name": "arthur king",
+          "username": "arthur_k",
+          "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+          "joinedAt": 1783382400000
+        },
+        "likes": 3,
+        "comments": [
+          {
+            "id": 33,
+            "blogId": 21,
+            "commentedBy": {
+              "name": "cindy cole",
+              "username": "cindy_cole",
+              "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "This article answered several questions I had. The explanations were concise while still covering the important details.",
+            "createdAt": 1783441595000,
+            "updatedAt": 1783441595000
+          },
+          {
+            "id": 37,
+            "blogId": 21,
+            "commentedBy": {
+              "name": "amara love",
+              "username": "amaralove",
+              "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "This article answered several questions I had. The explanations were concise while still covering the important details.",
+            "createdAt": 1783441596000,
+            "updatedAt": 1783441596000
+          },
+          {
+            "id": 43,
+            "blogId": 21,
+            "commentedBy": {
+              "name": "cindy cole",
+              "username": "cindy_cole",
+              "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "Excellent blog post with clear explanations and practical insights. Looking forward to reading more articles like this in the future.",
+            "createdAt": 1783441598000,
+            "updatedAt": 1783441598000
+          },
+          {
+            "id": 47,
+            "blogId": 21,
+            "commentedBy": {
+              "name": "amara love",
+              "username": "amaralove",
+              "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "The writing style made this article very enjoyable to read. I appreciate the practical advice and thoughtful examples throughout the post.",
+            "createdAt": 1783441599000,
+            "updatedAt": 1783441599000
+          },
+          {
+            "id": 49,
+            "blogId": 21,
+            "commentedBy": {
+              "name": "Mr Admin",
+              "username": "mr.admin_",
+              "about": "Welcome to our community! I'm the platform administrator, responsible for maintaining a safe, respectful, and engaging environment for everyone. I oversee content moderation, manage platform features, support our writers and readers, and work to ensure the community remains welcoming, creative, and enjoyable for all.",
+              "joinedAt": 1781568000000
+            },
+            "commentContent": "I appreciate how thoroughly this topic was covered. The information was presented in a way that kept me interested until the end.",
+            "createdAt": 1783441599000,
+            "updatedAt": 1783441599000
+          },
+          {
+            "id": 54,
+            "blogId": 21,
+            "commentedBy": {
+              "name": "Mr Admin",
+              "username": "mr.admin_",
+              "about": "Welcome to our community! I'm the platform administrator, responsible for maintaining a safe, respectful, and engaging environment for everyone. I oversee content moderation, manage platform features, support our writers and readers, and work to ensure the community remains welcoming, creative, and enjoyable for all.",
+              "joinedAt": 1781568000000
+            },
+            "commentContent": "I appreciate the effort that went into creating this post. It was informative, well-structured, and easy to follow.",
+            "createdAt": 1783441601000,
+            "updatedAt": 1783441601000
+          }
+        ]
+      }
+    }
+  ],
+  "getMyPoemComments": [
+    {
+      "id": 41,
+      "poemId": 21,
+      "commentContent": "I love how this poem captures deep emotions using simple yet elegant language. It left me feeling inspired and thoughtful.",
+      "createdAt": 1783441603000,
+      "updatedAt": 1783441603000,
+      "poem": {
+        "id": "21",
+        "title": "The Light Within",
+        "content": "There is a quiet light that lives within every heart, glowing gently even when hidden behind clouds of doubt. It cannot be borrowed, purchased, or stolen, for it is born from kindness, courage, and hope. During life's longest nights, that light becomes a faithful companion, guiding uncertain footsteps through unfamiliar paths. Every act of compassion makes it shine a little brighter. Every word of encouragement becomes another spark that warms both the giver and the receiver. Mountains may seem impossible to climb, yet determination transforms impossible dreams into steady progress. Rivers carve valleys not through force alone but through endless persistence. Stars continue to shine despite the darkness surrounding them, reminding us that brilliance is often noticed most during difficult times. Let your fears become teachers instead of prison walls. Let your failures become stepping stones instead of final destinations. Share your light freely with those who have forgotten their own, for hope grows stronger when divided among many hearts. Time will change faces, seasons, and circumstances, but the light built through honesty, resilience, and love remains untouched. Walk forward with confidence, knowing that every sunrise begins with a single ray of light. Trust the quiet strength within yourself, and allow it to illuminate every path you choose to follow.",
+        "createdAt": 1783441546000,
+        "updatedAt": 1783441546000,
+        "author": {
+          "name": "amara love",
+          "username": "amaralove",
+          "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+          "joinedAt": 1783382400000
+        },
+        "likes": 1,
+        "comments": [
+          {
+            "id": 37,
+            "poemId": 21,
+            "commentedBy": {
+              "name": "alwin marwin",
+              "username": "alwin_",
+              "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "The verses have a calming and almost magical quality to them. Thank you for sharing such a meaningful and expressive piece.",
+            "createdAt": 1783441602000,
+            "updatedAt": 1783441602000
+          },
+          {
+            "id": 41,
+            "poemId": 21,
+            "commentedBy": {
+              "name": "cindy cole",
+              "username": "cindy_cole",
+              "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "I love how this poem captures deep emotions using simple yet elegant language. It left me feeling inspired and thoughtful.",
+            "createdAt": 1783441603000,
+            "updatedAt": 1783441603000
+          }
+        ]
+      }
+    },
+    {
+      "id": 54,
+      "poemId": 23,
+      "commentContent": "This is a wonderful poem filled with emotion, imagination, and elegance. Thank you for sharing such a heartfelt piece that encourages reflection and appreciation.",
+      "createdAt": 1783441608000,
+      "updatedAt": 1783441608000,
+      "poem": {
+        "id": "23",
+        "title": "The Mountain's Silent Promise",
+        "content": "Far beyond the busy cities stands the ancient mountain, watching generations come and go with timeless patience. Its rocky cliffs have witnessed countless sunrises, storms, and silent winters without ever losing their quiet strength. Every traveler who begins the climb carries different dreams, fears, and hopes, yet the mountain welcomes each one without judgment. The winding trails demand effort, perseverance, and courage, teaching lessons that no classroom could ever fully explain. Along the journey, sparkling streams offer refreshment while gentle breezes cool the weary soul. Wildflowers bloom between weathered stones, proving that beauty often grows in the most unexpected places. As the path grows steeper, every step becomes more meaningful, and every breath carries greater determination. Finally reaching the summit reveals a breathtaking horizon stretching endlessly in every direction. From such heights, worries appear smaller, and gratitude grows larger than fear. The mountain whispers no words, yet its silence speaks of resilience, patience, and unwavering purpose. It reminds every climber that greatness is earned one careful step at a time, never through shortcuts or haste. Long after the descent begins, the strength discovered upon the mountain continues to live within the heart, guiding future journeys with confidence and quiet hope.",
+        "createdAt": 1783441546000,
+        "updatedAt": 1783441571000,
+        "author": {
+          "name": "arthur king",
+          "username": "arthur_k",
+          "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+          "joinedAt": 1783382400000
+        },
+        "likes": 0,
+        "comments": [
+          {
+            "id": 42,
+            "poemId": 23,
+            "commentedBy": {
+              "name": "arthur king",
+              "username": "arthur_k",
+              "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "The imagery in this poem is absolutely stunning. It creates a vivid journey that is both peaceful and emotionally uplifting.",
+            "createdAt": 1783441604000,
+            "updatedAt": 1783441604000
+          },
+          {
+            "id": 54,
+            "poemId": 23,
+            "commentedBy": {
+              "name": "cindy cole",
+              "username": "cindy_cole",
+              "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "This is a wonderful poem filled with emotion, imagination, and elegance. Thank you for sharing such a heartfelt piece that encourages reflection and appreciation.",
+            "createdAt": 1783441608000,
+            "updatedAt": 1783441608000
+          },
+          {
+            "id": 59,
+            "poemId": 23,
+            "commentedBy": {
+              "name": "alwin marwin",
+              "username": "alwin_",
+              "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "This poem is beautifully written and full of quiet wisdom. Each verse invites the reader to slow down and appreciate the beauty in everyday moments.",
+            "createdAt": 1783441609000,
+            "updatedAt": 1783441609000
+          }
+        ]
+      }
+    },
+    {
+      "id": 63,
+      "poemId": 29,
+      "commentContent": "The imagery in this poem is absolutely stunning. It creates a vivid journey that is both peaceful and emotionally uplifting.",
+      "createdAt": 1783441610000,
+      "updatedAt": 1783441610000,
+      "poem": {
+        "id": "29",
+        "title": "The Flame of Hope",
+        "content": "Within the quiet corners of every human heart burns a small but steadfast flame. It flickers during moments of doubt, yet it refuses to surrender completely to the surrounding darkness. Winds of hardship may bend its light, but they cannot erase the warmth it offers. Hope speaks softly rather than loudly, encouraging weary souls to take one more step when the road feels endless. Every kind word becomes another spark feeding the gentle fire. Every act of forgiveness adds fresh warmth to its glowing embrace. The strongest trees once began as fragile seeds hidden beneath cold earth, patiently waiting for their season to bloom. Likewise, dreams often grow in silence long before the world notices their beauty. The flame reminds us that courage is not the absence of fear but the decision to move forward despite it. Friends, family, and strangers alike may gather around this light, finding comfort in its quiet presence. As years pass, the flame continues to shine through victories and failures alike, illuminating paths once hidden by uncertainty. Hold it carefully, share it generously, and protect it through every storm. For as long as hope continues to burn within the heart, tomorrow will always carry the possibility of a brighter dawn.",
+        "createdAt": 1783441549000,
+        "updatedAt": 1783441549000,
+        "author": {
+          "name": "rafael watson",
+          "username": "rafael_wat",
+          "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+          "joinedAt": 1783382400000
+        },
+        "likes": 3,
+        "comments": [
+          {
+            "id": 63,
+            "poemId": 29,
+            "commentedBy": {
+              "name": "cindy cole",
+              "username": "cindy_cole",
+              "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "The imagery in this poem is absolutely stunning. It creates a vivid journey that is both peaceful and emotionally uplifting.",
+            "createdAt": 1783441610000,
+            "updatedAt": 1783441610000
+          }
+        ]
+      }
+    }
+  ]
+}

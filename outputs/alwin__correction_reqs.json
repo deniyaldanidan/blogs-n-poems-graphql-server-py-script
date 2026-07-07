@@ -1,0 +1,25 @@
+[
+  {
+    "id": 20,
+    "correction": "Your blog contains useful information, but the content organization could be improved. Please rearrange the paragraphs and headings to create a more logical flow from introduction to conclusion.",
+    "contentId": 15,
+    "contentType": "blog",
+    "user": {
+      "name": "alwin marwin",
+      "username": "alwin_",
+      "joinedAt": 1783382400000,
+      "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day."
+    },
+    "deadline": 1783742156000,
+    "updatedAt": 1783441570000,
+    "status": "corrected",
+    "correctionContent": {
+      "title": "A Beginner's Guide to REST APIs",
+      "description": "Understand what REST APIs are, how they work, and why they are essential in modern application development.",
+      "content": "REST APIs have become the standard method for communication between applications over the internet. REST, which stands for Representational State Transfer, defines a set of architectural principles for designing web services that are scalable, maintainable, and easy to understand. A REST API allows clients, such as web browsers or mobile applications, to send HTTP requests to servers using methods like GET, POST, PUT, PATCH, and DELETE. These requests typically exchange data in JSON format, making integration simple across different programming languages and platforms. Proper API design includes meaningful endpoint naming, consistent response structures, appropriate status codes, authentication, validation, and comprehensive documentation. REST APIs enable frontend and backend teams to work independently while allowing multiple applications to reuse the same backend services. As businesses increasingly adopt microservices and cloud-native architectures, understanding REST API design has become an essential skill for software developers. Whether building an e-commerce platform, social media application, or enterprise software, REST APIs provide the communication layer that connects different components into a cohesive system.",
+      "createdAt": 1783441543000,
+      "updatedAt": 1783441570000,
+      "archive": false
+    }
+  }
+]

@@ -1,0 +1,463 @@
+[
+  {
+    "id": "14",
+    "title": "The Benefits of Learning JavaScript in 2026",
+    "description": "Explore why JavaScript continues to be one of the most valuable programming languages for developers.",
+    "content": "JavaScript remains one of the most influential programming languages in the software development industry. Originally created to add interactivity to web pages, it has evolved into a versatile language capable of powering frontend applications, backend services, mobile apps, desktop software, and even IoT devices. Modern frameworks such as React, Vue, Angular, and Next.js have made JavaScript the foundation of countless web applications. On the backend, Node.js enables developers to build scalable APIs and real-time applications using the same language across the entire stack. Learning JavaScript provides numerous career opportunities because companies of all sizes require developers who can create dynamic user experiences. The language also has one of the largest open-source communities, providing extensive documentation, tutorials, and reusable libraries. While JavaScript continues to evolve with annual ECMAScript updates, its core concepts remain accessible for beginners. Understanding asynchronous programming, promises, event loops, and modules allows developers to build responsive and efficient applications. As web technologies continue to expand, JavaScript remains a valuable investment for anyone pursuing a career in software engineering.",
+    "createdAt": 1783441543000,
+    "updatedAt": 1783441543000,
+    "author": {
+      "name": "alwin marwin",
+      "username": "alwin_",
+      "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+      "joinedAt": 1783382400000
+    },
+    "likes": 0,
+    "comments": [
+      {
+        "id": 32,
+        "blogId": 14,
+        "commentedBy": {
+          "name": "alwin marwin",
+          "username": "alwin_",
+          "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "The writing style made this article very enjoyable to read. I appreciate the practical advice and thoughtful examples throughout the post.",
+        "createdAt": 1783441595000,
+        "updatedAt": 1783441595000
+      },
+      {
+        "id": 35,
+        "blogId": 14,
+        "commentedBy": {
+          "name": "alwin marwin",
+          "username": "alwin_",
+          "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "I really liked how the content balanced technical information with simple language. It made the article accessible for readers of different experience levels.",
+        "createdAt": 1783441596000,
+        "updatedAt": 1783441596000
+      },
+      {
+        "id": 39,
+        "blogId": 14,
+        "commentedBy": {
+          "name": "arthur king",
+          "username": "arthur_k",
+          "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "Your writing makes complex topics feel approachable. I found this post informative, engaging, and worth sharing with others.",
+        "createdAt": 1783441597000,
+        "updatedAt": 1783441597000
+      },
+      {
+        "id": 45,
+        "blogId": 14,
+        "commentedBy": {
+          "name": "arthur king",
+          "username": "arthur_k",
+          "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "The explanations were clear and the flow of the article was excellent. I came away with a much better understanding of the subject.",
+        "createdAt": 1783441598000,
+        "updatedAt": 1783441598000
+      },
+      {
+        "id": 51,
+        "blogId": 14,
+        "commentedBy": {
+          "name": "amara love",
+          "username": "amaralove",
+          "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "I learned something new from this article today. Thank you for taking the time to write such detailed and useful content.",
+        "createdAt": 1783441600000,
+        "updatedAt": 1783441600000
+      }
+    ]
+  },
+  {
+    "id": "15",
+    "title": "A Beginner's Guide to REST APIs",
+    "description": "Understand what REST APIs are, how they work, and why they are essential in modern application development.",
+    "content": "REST APIs have become the standard method for communication between applications over the internet. REST, which stands for Representational State Transfer, defines a set of architectural principles for designing web services that are scalable, maintainable, and easy to understand. A REST API allows clients, such as web browsers or mobile applications, to send HTTP requests to servers using methods like GET, POST, PUT, PATCH, and DELETE. These requests typically exchange data in JSON format, making integration simple across different programming languages and platforms. Proper API design includes meaningful endpoint naming, consistent response structures, appropriate status codes, authentication, validation, and comprehensive documentation. REST APIs enable frontend and backend teams to work independently while allowing multiple applications to reuse the same backend services. As businesses increasingly adopt microservices and cloud-native architectures, understanding REST API design has become an essential skill for software developers. Whether building an e-commerce platform, social media application, or enterprise software, REST APIs provide the communication layer that connects different components into a cohesive system.",
+    "createdAt": 1783441543000,
+    "updatedAt": 1783441570000,
+    "author": {
+      "name": "alwin marwin",
+      "username": "alwin_",
+      "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+      "joinedAt": 1783382400000
+    },
+    "likes": 1,
+    "comments": [
+      {
+        "id": 44,
+        "blogId": 15,
+        "commentedBy": {
+          "name": "alwin marwin",
+          "username": "alwin_",
+          "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "This was a high-quality blog post with meaningful information throughout. I look forward to reading more content from this series.",
+        "createdAt": 1783441598000,
+        "updatedAt": 1783441598000
+      },
+      {
+        "id": 53,
+        "blogId": 15,
+        "commentedBy": {
+          "name": "alwin marwin",
+          "username": "alwin_",
+          "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "I learned something new from this article today. Thank you for taking the time to write such detailed and useful content.",
+        "createdAt": 1783441600000,
+        "updatedAt": 1783441600000
+      }
+    ]
+  },
+  {
+    "id": "16",
+    "title": "Why Version Control is Essential for Every Developer",
+    "description": "Learn how version control systems improve collaboration, productivity, and code quality in software projects.",
+    "content": "Version control systems have revolutionized software development by allowing developers to track changes, collaborate efficiently, and maintain a complete history of their projects. Git has become the industry standard due to its distributed architecture, speed, and flexibility. By using version control, developers can create branches for new features, fix bugs independently, and merge changes without affecting the stability of the main codebase. Platforms like GitHub, GitLab, and Bitbucket further enhance collaboration by offering pull requests, code reviews, issue tracking, and continuous integration workflows. Version control also acts as a safety net, enabling teams to revert mistakes and recover previous versions of their applications. Even solo developers benefit from maintaining a detailed project history and experimenting without fear of losing progress. Adopting meaningful commit messages, structured branching strategies, and regular code reviews improves overall software quality. As projects grow in complexity, version control becomes indispensable for managing contributions from multiple developers while ensuring stability and maintainability.",
+    "createdAt": 1783441543000,
+    "updatedAt": 1783441543000,
+    "author": {
+      "name": "alwin marwin",
+      "username": "alwin_",
+      "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+      "joinedAt": 1783382400000
+    },
+    "likes": 2,
+    "comments": [
+      {
+        "id": 31,
+        "blogId": 16,
+        "commentedBy": {
+          "name": "amara love",
+          "username": "amaralove",
+          "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "I really liked how the content balanced technical information with simple language. It made the article accessible for readers of different experience levels.",
+        "createdAt": 1783441594000,
+        "updatedAt": 1783441594000
+      }
+    ]
+  },
+  {
+    "id": "17",
+    "title": "How DevOps Improves Software Development",
+    "description": "Discover how DevOps practices help teams deliver software faster with greater reliability and collaboration.",
+    "content": "DevOps is a software development culture that bridges the gap between development and operations teams. Instead of treating development and deployment as separate processes, DevOps encourages collaboration, automation, and continuous improvement throughout the software lifecycle. Continuous Integration (CI) allows developers to merge code frequently while automated testing verifies functionality before deployment. Continuous Deployment (CD) further automates software releases, enabling organizations to deliver updates quickly and reliably. Infrastructure as Code allows servers and cloud resources to be managed through version-controlled configuration files, reducing manual errors and improving consistency across environments. Monitoring and observability tools provide valuable insights into application performance, helping teams identify and resolve issues before they impact users. DevOps also emphasizes security through DevSecOps practices, integrating vulnerability scanning and compliance checks into development pipelines. Organizations that successfully adopt DevOps often experience faster release cycles, improved software quality, greater system reliability, and enhanced collaboration among cross-functional teams. As cloud computing and automation continue to advance, DevOps remains a critical methodology for building modern, scalable software systems.",
+    "createdAt": 1783441543000,
+    "updatedAt": 1783441543000,
+    "author": {
+      "name": "alwin marwin",
+      "username": "alwin_",
+      "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+      "joinedAt": 1783382400000
+    },
+    "likes": 1,
+    "comments": [
+      {
+        "id": 41,
+        "blogId": 17,
+        "commentedBy": {
+          "name": "alwin marwin",
+          "username": "alwin_",
+          "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "I learned something new from this article today. Thank you for taking the time to write such detailed and useful content.",
+        "createdAt": 1783441597000,
+        "updatedAt": 1783441597000
+      }
+    ]
+  },
+  {
+    "id": "18",
+    "title": "The Future of Artificial Intelligence in Everyday Life",
+    "description": "Discover how artificial intelligence is transforming the way we work, communicate, and solve everyday problems.",
+    "content": "Artificial intelligence has rapidly evolved from a futuristic concept into a practical technology that influences nearly every aspect of modern life. Whether it is recommending movies on streaming platforms, assisting with navigation, filtering spam emails, or powering virtual assistants, AI has become an invisible yet essential part of our daily routines. Businesses are increasingly adopting AI to automate repetitive tasks, analyze large datasets, and improve customer experiences. Healthcare professionals use AI to assist with medical imaging and early disease detection, while financial institutions rely on machine learning to detect fraudulent transactions and manage risk. Education is also benefiting from personalized learning systems that adapt to the pace and style of individual students. Despite these advancements, AI presents challenges related to privacy, transparency, and job displacement. Organizations must ensure that AI systems are developed responsibly, minimizing bias and protecting user data. Governments and technology companies are working together to establish ethical guidelines and regulations that encourage innovation while safeguarding society. Looking ahead, AI will continue to expand into autonomous vehicles, robotics, smart cities, and scientific research. As the technology matures, success will depend not only on technical innovation but also on human collaboration. Developers, policymakers, educators, and businesses all have a role to play in shaping an AI-powered future that benefits everyone. Understanding AI is becoming an essential skill, not just for engineers but for anyone who wants to thrive in a digital world. By embracing continuous learning and responsible development, society can unlock the enormous potential of artificial intelligence while minimizing its risks.",
+    "createdAt": 1783441544000,
+    "updatedAt": 1783441544000,
+    "author": {
+      "name": "arthur king",
+      "username": "arthur_k",
+      "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+      "joinedAt": 1783382400000
+    },
+    "likes": 1,
+    "comments": [
+      {
+        "id": 30,
+        "blogId": 18,
+        "commentedBy": {
+          "name": "cindy cole",
+          "username": "cindy_cole",
+          "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "I appreciate the effort that went into creating this post. It was informative, well-structured, and easy to follow.",
+        "createdAt": 1783441594000,
+        "updatedAt": 1783441594000
+      },
+      {
+        "id": 42,
+        "blogId": 18,
+        "commentedBy": {
+          "name": "cindy cole",
+          "username": "cindy_cole",
+          "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "This topic has always interested me, and your perspective was refreshing. The examples made the concepts much easier to understand.",
+        "createdAt": 1783441597000,
+        "updatedAt": 1783441597000
+      }
+    ]
+  },
+  {
+    "id": "19",
+    "title": "Why Responsive Web Design Matters More Than Ever",
+    "description": "Learn why responsive web design is essential for modern websites and how it improves user experience across all devices.",
+    "content": "Responsive web design has become a fundamental requirement for creating successful websites in today's digital landscape. With users accessing websites from smartphones, tablets, laptops, and desktop computers, a website must adapt seamlessly to different screen sizes and resolutions. A responsive design ensures that layouts, images, navigation menus, and typography remain easy to use regardless of the device being used. Beyond improving user experience, responsive websites contribute significantly to search engine optimization because search engines prioritize mobile-friendly content. Businesses that fail to optimize their websites for smaller screens risk losing customers who expect fast-loading and visually appealing experiences. Modern CSS technologies such as Flexbox, Grid, and media queries make it easier than ever for developers to build adaptive layouts without maintaining separate mobile websites. Performance optimization is equally important, as responsive websites should deliver compressed images, efficient code, and fast loading times. Accessibility should also be considered by ensuring readable fonts, proper color contrast, and keyboard navigation support. As new devices continue to emerge, responsive design remains a future-proof approach that reduces maintenance costs while delivering consistent branding across platforms. Investing in responsive web development ultimately leads to higher customer satisfaction, improved conversion rates, and stronger online visibility. Whether creating a personal portfolio, an e-commerce platform, or a business website, responsive design should be treated as a core principle rather than an optional feature.",
+    "createdAt": 1783441544000,
+    "updatedAt": 1783441571000,
+    "author": {
+      "name": "arthur king",
+      "username": "arthur_k",
+      "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+      "joinedAt": 1783382400000
+    },
+    "likes": 1,
+    "comments": [
+      {
+        "id": 46,
+        "blogId": 19,
+        "commentedBy": {
+          "name": "cindy cole",
+          "username": "cindy_cole",
+          "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "This was a fantastic read from start to finish. I really enjoyed the way the ideas were explained in a simple and engaging manner.",
+        "createdAt": 1783441598000,
+        "updatedAt": 1783441598000
+      },
+      {
+        "id": 48,
+        "blogId": 19,
+        "commentedBy": {
+          "name": "Mr Admin",
+          "username": "mr.admin_",
+          "about": "Welcome to our community! I'm the platform administrator, responsible for maintaining a safe, respectful, and engaging environment for everyone. I oversee content moderation, manage platform features, support our writers and readers, and work to ensure the community remains welcoming, creative, and enjoyable for all.",
+          "joinedAt": 1781568000000
+        },
+        "commentContent": "This was a fantastic read from start to finish. I really enjoyed the way the ideas were explained in a simple and engaging manner.",
+        "createdAt": 1783441599000,
+        "updatedAt": 1783441599000
+      },
+      {
+        "id": 50,
+        "blogId": 19,
+        "commentedBy": {
+          "name": "rafael watson",
+          "username": "rafael_wat",
+          "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "I learned something new from this article today. Thank you for taking the time to write such detailed and useful content.",
+        "createdAt": 1783441599000,
+        "updatedAt": 1783441599000
+      },
+      {
+        "id": 52,
+        "blogId": 19,
+        "commentedBy": {
+          "name": "rafael watson",
+          "username": "rafael_wat",
+          "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "This is one of the better articles I've read on this topic recently. The content was organized well and provided real value.",
+        "createdAt": 1783441600000,
+        "updatedAt": 1783441600000
+      }
+    ]
+  },
+  {
+    "id": "20",
+    "title": "Getting Started with Cloud Computing",
+    "description": "An introduction to cloud computing, its benefits, deployment models, and why businesses are embracing the cloud.",
+    "content": "Cloud computing has transformed the way individuals and organizations store, manage, and process data. Instead of relying solely on physical servers located within company offices, businesses can rent computing resources over the internet from cloud service providers. This approach reduces upfront infrastructure costs while offering scalability, reliability, and flexibility. The three primary service models are Infrastructure as a Service, Platform as a Service, and Software as a Service. Each model provides different levels of control and management depending on business needs. Organizations can choose between public, private, hybrid, or multi-cloud deployment strategies based on security requirements and operational goals. Cloud computing also enables remote collaboration by allowing employees to access applications and files securely from anywhere with an internet connection. Features such as automated backups, disaster recovery, and elastic resource allocation help organizations improve resilience while minimizing downtime. Security remains a shared responsibility between cloud providers and customers, making proper identity management, encryption, and monitoring essential. As cloud technologies continue to evolve, businesses are increasingly integrating artificial intelligence, serverless computing, and container orchestration into their cloud environments. Understanding cloud computing has become a valuable skill for developers, IT professionals, and business leaders alike. Organizations that successfully adopt cloud solutions often gain improved operational efficiency, faster product development, and greater agility in responding to changing market demands.",
+    "createdAt": 1783441544000,
+    "updatedAt": 1783441570000,
+    "author": {
+      "name": "arthur king",
+      "username": "arthur_k",
+      "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+      "joinedAt": 1783382400000
+    },
+    "likes": 5,
+    "comments": [
+      {
+        "id": 34,
+        "blogId": 20,
+        "commentedBy": {
+          "name": "cindy cole",
+          "username": "cindy_cole",
+          "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "Fantastic article with plenty of useful insights. I especially liked how the key points were explained in a straightforward manner.",
+        "createdAt": 1783441595000,
+        "updatedAt": 1783441595000
+      },
+      {
+        "id": 36,
+        "blogId": 20,
+        "commentedBy": {
+          "name": "arthur king",
+          "username": "arthur_k",
+          "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "I appreciate how thoroughly this topic was covered. The information was presented in a way that kept me interested until the end.",
+        "createdAt": 1783441596000,
+        "updatedAt": 1783441596000
+      },
+      {
+        "id": 38,
+        "blogId": 20,
+        "commentedBy": {
+          "name": "alwin marwin",
+          "username": "alwin_",
+          "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "Your writing makes complex topics feel approachable. I found this post informative, engaging, and worth sharing with others.",
+        "createdAt": 1783441596000,
+        "updatedAt": 1783441596000
+      },
+      {
+        "id": 40,
+        "blogId": 20,
+        "commentedBy": {
+          "name": "amara love",
+          "username": "amaralove",
+          "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "This was a high-quality blog post with meaningful information throughout. I look forward to reading more content from this series.",
+        "createdAt": 1783441597000,
+        "updatedAt": 1783441597000
+      }
+    ]
+  },
+  {
+    "id": "21",
+    "title": "The Importance of Cybersecurity in the Digital Age",
+    "description": "Explore why cybersecurity is critical for individuals and organizations in an increasingly connected world.",
+    "content": "Cybersecurity has become one of the most important aspects of modern technology as digital systems continue to expand across every industry. Individuals and organizations rely on computers, smartphones, cloud services, and online platforms to store valuable information and conduct daily operations. This increased connectivity also creates opportunities for cybercriminals to exploit vulnerabilities through phishing attacks, ransomware, malware, and data breaches. Protecting digital assets requires a combination of technical solutions, employee awareness, and strong security policies. Organizations should implement multi-factor authentication, regularly update software, encrypt sensitive data, and continuously monitor their networks for suspicious activity. Security awareness training plays an equally important role because human error remains one of the leading causes of successful cyberattacks. Businesses should establish incident response plans to quickly detect, contain, and recover from security incidents while minimizing operational disruption. Governments and international organizations continue developing cybersecurity frameworks to strengthen digital resilience and protect critical infrastructure. Emerging technologies such as artificial intelligence are helping security teams identify threats more quickly, although attackers are also using advanced tools to create increasingly sophisticated attacks. As digital transformation accelerates, cybersecurity should be viewed as an ongoing process rather than a one-time investment. Building a culture of security, adopting best practices, and continuously improving defenses will help individuals and organizations reduce risk while maintaining trust in an increasingly connected world.",
+    "createdAt": 1783441545000,
+    "updatedAt": 1783441545000,
+    "author": {
+      "name": "arthur king",
+      "username": "arthur_k",
+      "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+      "joinedAt": 1783382400000
+    },
+    "likes": 3,
+    "comments": [
+      {
+        "id": 33,
+        "blogId": 21,
+        "commentedBy": {
+          "name": "cindy cole",
+          "username": "cindy_cole",
+          "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "This article answered several questions I had. The explanations were concise while still covering the important details.",
+        "createdAt": 1783441595000,
+        "updatedAt": 1783441595000
+      },
+      {
+        "id": 37,
+        "blogId": 21,
+        "commentedBy": {
+          "name": "amara love",
+          "username": "amaralove",
+          "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "This article answered several questions I had. The explanations were concise while still covering the important details.",
+        "createdAt": 1783441596000,
+        "updatedAt": 1783441596000
+      },
+      {
+        "id": 43,
+        "blogId": 21,
+        "commentedBy": {
+          "name": "cindy cole",
+          "username": "cindy_cole",
+          "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "Excellent blog post with clear explanations and practical insights. Looking forward to reading more articles like this in the future.",
+        "createdAt": 1783441598000,
+        "updatedAt": 1783441598000
+      },
+      {
+        "id": 47,
+        "blogId": 21,
+        "commentedBy": {
+          "name": "amara love",
+          "username": "amaralove",
+          "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+          "joinedAt": 1783382400000
+        },
+        "commentContent": "The writing style made this article very enjoyable to read. I appreciate the practical advice and thoughtful examples throughout the post.",
+        "createdAt": 1783441599000,
+        "updatedAt": 1783441599000
+      },
+      {
+        "id": 49,
+        "blogId": 21,
+        "commentedBy": {
+          "name": "Mr Admin",
+          "username": "mr.admin_",
+          "about": "Welcome to our community! I'm the platform administrator, responsible for maintaining a safe, respectful, and engaging environment for everyone. I oversee content moderation, manage platform features, support our writers and readers, and work to ensure the community remains welcoming, creative, and enjoyable for all.",
+          "joinedAt": 1781568000000
+        },
+        "commentContent": "I appreciate how thoroughly this topic was covered. The information was presented in a way that kept me interested until the end.",
+        "createdAt": 1783441599000,
+        "updatedAt": 1783441599000
+      },
+      {
+        "id": 54,
+        "blogId": 21,
+        "commentedBy": {
+          "name": "Mr Admin",
+          "username": "mr.admin_",
+          "about": "Welcome to our community! I'm the platform administrator, responsible for maintaining a safe, respectful, and engaging environment for everyone. I oversee content moderation, manage platform features, support our writers and readers, and work to ensure the community remains welcoming, creative, and enjoyable for all.",
+          "joinedAt": 1781568000000
+        },
+        "commentContent": "I appreciate the effort that went into creating this post. It was informative, well-structured, and easy to follow.",
+        "createdAt": 1783441601000,
+        "updatedAt": 1783441601000
+      }
+    ]
+  }
+]

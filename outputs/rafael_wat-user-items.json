@@ -1,0 +1,873 @@
+{
+  "getMyLikedBlogs": [
+    {
+      "id": "18",
+      "title": "The Future of Artificial Intelligence in Everyday Life",
+      "description": "Discover how artificial intelligence is transforming the way we work, communicate, and solve everyday problems.",
+      "content": "Artificial intelligence has rapidly evolved from a futuristic concept into a practical technology that influences nearly every aspect of modern life. Whether it is recommending movies on streaming platforms, assisting with navigation, filtering spam emails, or powering virtual assistants, AI has become an invisible yet essential part of our daily routines. Businesses are increasingly adopting AI to automate repetitive tasks, analyze large datasets, and improve customer experiences. Healthcare professionals use AI to assist with medical imaging and early disease detection, while financial institutions rely on machine learning to detect fraudulent transactions and manage risk. Education is also benefiting from personalized learning systems that adapt to the pace and style of individual students. Despite these advancements, AI presents challenges related to privacy, transparency, and job displacement. Organizations must ensure that AI systems are developed responsibly, minimizing bias and protecting user data. Governments and technology companies are working together to establish ethical guidelines and regulations that encourage innovation while safeguarding society. Looking ahead, AI will continue to expand into autonomous vehicles, robotics, smart cities, and scientific research. As the technology matures, success will depend not only on technical innovation but also on human collaboration. Developers, policymakers, educators, and businesses all have a role to play in shaping an AI-powered future that benefits everyone. Understanding AI is becoming an essential skill, not just for engineers but for anyone who wants to thrive in a digital world. By embracing continuous learning and responsible development, society can unlock the enormous potential of artificial intelligence while minimizing its risks.",
+      "createdAt": 1783441544000,
+      "updatedAt": 1783441544000,
+      "author": {
+        "name": "arthur king",
+        "username": "arthur_k",
+        "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+        "joinedAt": 1783382400000
+      },
+      "likes": 1,
+      "comments": [
+        {
+          "id": 30,
+          "blogId": 18,
+          "commentedBy": {
+            "name": "cindy cole",
+            "username": "cindy_cole",
+            "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "I appreciate the effort that went into creating this post. It was informative, well-structured, and easy to follow.",
+          "createdAt": 1783441594000,
+          "updatedAt": 1783441594000
+        },
+        {
+          "id": 42,
+          "blogId": 18,
+          "commentedBy": {
+            "name": "cindy cole",
+            "username": "cindy_cole",
+            "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "This topic has always interested me, and your perspective was refreshing. The examples made the concepts much easier to understand.",
+          "createdAt": 1783441597000,
+          "updatedAt": 1783441597000
+        }
+      ]
+    }
+  ],
+  "getMyLikedPoems": [
+    {
+      "id": "21",
+      "title": "The Light Within",
+      "content": "There is a quiet light that lives within every heart, glowing gently even when hidden behind clouds of doubt. It cannot be borrowed, purchased, or stolen, for it is born from kindness, courage, and hope. During life's longest nights, that light becomes a faithful companion, guiding uncertain footsteps through unfamiliar paths. Every act of compassion makes it shine a little brighter. Every word of encouragement becomes another spark that warms both the giver and the receiver. Mountains may seem impossible to climb, yet determination transforms impossible dreams into steady progress. Rivers carve valleys not through force alone but through endless persistence. Stars continue to shine despite the darkness surrounding them, reminding us that brilliance is often noticed most during difficult times. Let your fears become teachers instead of prison walls. Let your failures become stepping stones instead of final destinations. Share your light freely with those who have forgotten their own, for hope grows stronger when divided among many hearts. Time will change faces, seasons, and circumstances, but the light built through honesty, resilience, and love remains untouched. Walk forward with confidence, knowing that every sunrise begins with a single ray of light. Trust the quiet strength within yourself, and allow it to illuminate every path you choose to follow.",
+      "createdAt": 1783441546000,
+      "updatedAt": 1783441546000,
+      "author": {
+        "name": "amara love",
+        "username": "amaralove",
+        "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+        "joinedAt": 1783382400000
+      },
+      "likes": 1,
+      "comments": [
+        {
+          "id": 37,
+          "poemId": 21,
+          "commentedBy": {
+            "name": "alwin marwin",
+            "username": "alwin_",
+            "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "The verses have a calming and almost magical quality to them. Thank you for sharing such a meaningful and expressive piece.",
+          "createdAt": 1783441602000,
+          "updatedAt": 1783441602000
+        },
+        {
+          "id": 41,
+          "poemId": 21,
+          "commentedBy": {
+            "name": "cindy cole",
+            "username": "cindy_cole",
+            "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "I love how this poem captures deep emotions using simple yet elegant language. It left me feeling inspired and thoughtful.",
+          "createdAt": 1783441603000,
+          "updatedAt": 1783441603000
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "title": "Moonlight on the Lake",
+      "content": "As evening gently settles across the countryside, a peaceful lake becomes a mirror for the moon above. Silver reflections shimmer across the calm water, dancing with every gentle breeze that passes through the night. The stars gather silently overhead, filling the heavens with tiny lights that seem close enough to touch. Along the quiet shoreline, reeds sway softly while frogs and crickets perform nature's timeless evening melody. Every ripple spreads outward in graceful circles, reminding us that even the smallest action can travel farther than imagined. A lone boat rests quietly upon the water, drifting without urgency beneath the comforting glow of the moon. Tall trees stand as faithful guardians around the lake, their reflections blending with the darkness in perfect harmony. The cool night air carries the scent of fresh water and blooming wildflowers, inviting peaceful thoughts to replace the noise of the day. Here, time appears to slow, allowing every heartbeat to match the gentle rhythm of the waves. The lake asks for nothing except quiet appreciation, offering calm to every soul willing to pause and listen. Beneath the moonlight, worries fade into the stillness, replaced by gratitude, wonder, and the comforting reminder that peace often waits in the simplest moments of nature.",
+      "createdAt": 1783441547000,
+      "updatedAt": 1783441547000,
+      "author": {
+        "name": "arthur king",
+        "username": "arthur_k",
+        "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+        "joinedAt": 1783382400000
+      },
+      "likes": 4,
+      "comments": [
+        {
+          "id": 45,
+          "poemId": 24,
+          "commentedBy": {
+            "name": "amara love",
+            "username": "amaralove",
+            "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "I really connected with the emotions expressed in this poem. The ending was especially powerful and left a lasting impression on me.",
+          "createdAt": 1783441605000,
+          "updatedAt": 1783441605000
+        },
+        {
+          "id": 49,
+          "poemId": 24,
+          "commentedBy": {
+            "name": "arthur king",
+            "username": "arthur_k",
+            "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "I appreciate the gentle pace and heartfelt emotions throughout this poem. It creates a wonderful balance between simplicity and depth.",
+          "createdAt": 1783441606000,
+          "updatedAt": 1783441606000
+        },
+        {
+          "id": 53,
+          "poemId": 24,
+          "commentedBy": {
+            "name": "alwin marwin",
+            "username": "alwin_",
+            "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "There's something incredibly peaceful about the way this poem unfolds. Every sentence adds another layer of beauty and meaning to the overall experience.",
+          "createdAt": 1783441607000,
+          "updatedAt": 1783441607000
+        },
+        {
+          "id": 55,
+          "poemId": 24,
+          "commentedBy": {
+            "name": "amara love",
+            "username": "amaralove",
+            "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "The emotions expressed here feel authentic and deeply personal. I found the entire poem both comforting and inspiring.",
+          "createdAt": 1783441608000,
+          "updatedAt": 1783441608000
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "title": "Under the Midnight Sky",
+      "content": "When daylight quietly folds its golden wings, the night unfolds a blanket woven from endless stars. The moon rises with calm elegance, pouring silver light across silent fields and peaceful rivers. Every constellation tells a story carried through generations, reminding dreamers that wonder has no beginning and no end. Crickets perform their evening symphony while cool breezes wander gently through sleeping forests. The darkness is never empty; it is filled with quiet conversations between distant galaxies and patient mountains. Every shooting star becomes a fleeting wish racing across eternity, leaving behind only amazement. The world slows beneath the midnight sky, inviting every restless heart to breathe a little deeper and listen a little longer. Shadows soften sharp edges, allowing imagination to paint landscapes untouched by daylight. Owls glide silently through ancient trees while lakes shimmer beneath the moon's gentle embrace. In the stillness, forgotten hopes begin to awaken, finding courage where fear once lingered. The stars remind us that even the smallest light can travel across unimaginable distances. Every night becomes a canvas where dreams gather strength before greeting the morning sun. Beneath the quiet heavens, the soul remembers that peace is not found in noise but in the calm spaces between every heartbeat.",
+      "createdAt": 1783441549000,
+      "updatedAt": 1783441549000,
+      "author": {
+        "name": "rafael watson",
+        "username": "rafael_wat",
+        "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+        "joinedAt": 1783382400000
+      },
+      "likes": 2,
+      "comments": [
+        {
+          "id": 39,
+          "poemId": 27,
+          "commentedBy": {
+            "name": "amara love",
+            "username": "amaralove",
+            "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "The imagery in this poem is absolutely stunning. It creates a vivid journey that is both peaceful and emotionally uplifting.",
+          "createdAt": 1783441603000,
+          "updatedAt": 1783441603000
+        },
+        {
+          "id": 61,
+          "poemId": 27,
+          "commentedBy": {
+            "name": "rafael watson",
+            "username": "rafael_wat",
+            "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "This poem touched my heart in a quiet but meaningful way. I found myself reading it a second time just to appreciate its beauty even more.",
+          "createdAt": 1783441610000,
+          "updatedAt": 1783441610000
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "title": "The Flame of Hope",
+      "content": "Within the quiet corners of every human heart burns a small but steadfast flame. It flickers during moments of doubt, yet it refuses to surrender completely to the surrounding darkness. Winds of hardship may bend its light, but they cannot erase the warmth it offers. Hope speaks softly rather than loudly, encouraging weary souls to take one more step when the road feels endless. Every kind word becomes another spark feeding the gentle fire. Every act of forgiveness adds fresh warmth to its glowing embrace. The strongest trees once began as fragile seeds hidden beneath cold earth, patiently waiting for their season to bloom. Likewise, dreams often grow in silence long before the world notices their beauty. The flame reminds us that courage is not the absence of fear but the decision to move forward despite it. Friends, family, and strangers alike may gather around this light, finding comfort in its quiet presence. As years pass, the flame continues to shine through victories and failures alike, illuminating paths once hidden by uncertainty. Hold it carefully, share it generously, and protect it through every storm. For as long as hope continues to burn within the heart, tomorrow will always carry the possibility of a brighter dawn.",
+      "createdAt": 1783441549000,
+      "updatedAt": 1783441549000,
+      "author": {
+        "name": "rafael watson",
+        "username": "rafael_wat",
+        "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+        "joinedAt": 1783382400000
+      },
+      "likes": 3,
+      "comments": [
+        {
+          "id": 63,
+          "poemId": 29,
+          "commentedBy": {
+            "name": "cindy cole",
+            "username": "cindy_cole",
+            "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "The imagery in this poem is absolutely stunning. It creates a vivid journey that is both peaceful and emotionally uplifting.",
+          "createdAt": 1783441610000,
+          "updatedAt": 1783441610000
+        }
+      ]
+    }
+  ],
+  "getMyBlogComments": [
+    {
+      "id": 50,
+      "blogId": 19,
+      "commentContent": "I learned something new from this article today. Thank you for taking the time to write such detailed and useful content.",
+      "createdAt": 1783441599000,
+      "updatedAt": 1783441599000,
+      "blog": {
+        "id": "19",
+        "title": "Why Responsive Web Design Matters More Than Ever",
+        "description": "Learn why responsive web design is essential for modern websites and how it improves user experience across all devices.",
+        "content": "Responsive web design has become a fundamental requirement for creating successful websites in today's digital landscape. With users accessing websites from smartphones, tablets, laptops, and desktop computers, a website must adapt seamlessly to different screen sizes and resolutions. A responsive design ensures that layouts, images, navigation menus, and typography remain easy to use regardless of the device being used. Beyond improving user experience, responsive websites contribute significantly to search engine optimization because search engines prioritize mobile-friendly content. Businesses that fail to optimize their websites for smaller screens risk losing customers who expect fast-loading and visually appealing experiences. Modern CSS technologies such as Flexbox, Grid, and media queries make it easier than ever for developers to build adaptive layouts without maintaining separate mobile websites. Performance optimization is equally important, as responsive websites should deliver compressed images, efficient code, and fast loading times. Accessibility should also be considered by ensuring readable fonts, proper color contrast, and keyboard navigation support. As new devices continue to emerge, responsive design remains a future-proof approach that reduces maintenance costs while delivering consistent branding across platforms. Investing in responsive web development ultimately leads to higher customer satisfaction, improved conversion rates, and stronger online visibility. Whether creating a personal portfolio, an e-commerce platform, or a business website, responsive design should be treated as a core principle rather than an optional feature.",
+        "createdAt": 1783441544000,
+        "updatedAt": 1783441571000,
+        "author": {
+          "name": "arthur king",
+          "username": "arthur_k",
+          "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+          "joinedAt": 1783382400000
+        },
+        "likes": 1,
+        "comments": [
+          {
+            "id": 46,
+            "blogId": 19,
+            "commentedBy": {
+              "name": "cindy cole",
+              "username": "cindy_cole",
+              "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "This was a fantastic read from start to finish. I really enjoyed the way the ideas were explained in a simple and engaging manner.",
+            "createdAt": 1783441598000,
+            "updatedAt": 1783441598000
+          },
+          {
+            "id": 48,
+            "blogId": 19,
+            "commentedBy": {
+              "name": "Mr Admin",
+              "username": "mr.admin_",
+              "about": "Welcome to our community! I'm the platform administrator, responsible for maintaining a safe, respectful, and engaging environment for everyone. I oversee content moderation, manage platform features, support our writers and readers, and work to ensure the community remains welcoming, creative, and enjoyable for all.",
+              "joinedAt": 1781568000000
+            },
+            "commentContent": "This was a fantastic read from start to finish. I really enjoyed the way the ideas were explained in a simple and engaging manner.",
+            "createdAt": 1783441599000,
+            "updatedAt": 1783441599000
+          },
+          {
+            "id": 50,
+            "blogId": 19,
+            "commentedBy": {
+              "name": "rafael watson",
+              "username": "rafael_wat",
+              "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "I learned something new from this article today. Thank you for taking the time to write such detailed and useful content.",
+            "createdAt": 1783441599000,
+            "updatedAt": 1783441599000
+          },
+          {
+            "id": 52,
+            "blogId": 19,
+            "commentedBy": {
+              "name": "rafael watson",
+              "username": "rafael_wat",
+              "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "This is one of the better articles I've read on this topic recently. The content was organized well and provided real value.",
+            "createdAt": 1783441600000,
+            "updatedAt": 1783441600000
+          }
+        ]
+      }
+    },
+    {
+      "id": 52,
+      "blogId": 19,
+      "commentContent": "This is one of the better articles I've read on this topic recently. The content was organized well and provided real value.",
+      "createdAt": 1783441600000,
+      "updatedAt": 1783441600000,
+      "blog": {
+        "id": "19",
+        "title": "Why Responsive Web Design Matters More Than Ever",
+        "description": "Learn why responsive web design is essential for modern websites and how it improves user experience across all devices.",
+        "content": "Responsive web design has become a fundamental requirement for creating successful websites in today's digital landscape. With users accessing websites from smartphones, tablets, laptops, and desktop computers, a website must adapt seamlessly to different screen sizes and resolutions. A responsive design ensures that layouts, images, navigation menus, and typography remain easy to use regardless of the device being used. Beyond improving user experience, responsive websites contribute significantly to search engine optimization because search engines prioritize mobile-friendly content. Businesses that fail to optimize their websites for smaller screens risk losing customers who expect fast-loading and visually appealing experiences. Modern CSS technologies such as Flexbox, Grid, and media queries make it easier than ever for developers to build adaptive layouts without maintaining separate mobile websites. Performance optimization is equally important, as responsive websites should deliver compressed images, efficient code, and fast loading times. Accessibility should also be considered by ensuring readable fonts, proper color contrast, and keyboard navigation support. As new devices continue to emerge, responsive design remains a future-proof approach that reduces maintenance costs while delivering consistent branding across platforms. Investing in responsive web development ultimately leads to higher customer satisfaction, improved conversion rates, and stronger online visibility. Whether creating a personal portfolio, an e-commerce platform, or a business website, responsive design should be treated as a core principle rather than an optional feature.",
+        "createdAt": 1783441544000,
+        "updatedAt": 1783441571000,
+        "author": {
+          "name": "arthur king",
+          "username": "arthur_k",
+          "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+          "joinedAt": 1783382400000
+        },
+        "likes": 1,
+        "comments": [
+          {
+            "id": 46,
+            "blogId": 19,
+            "commentedBy": {
+              "name": "cindy cole",
+              "username": "cindy_cole",
+              "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "This was a fantastic read from start to finish. I really enjoyed the way the ideas were explained in a simple and engaging manner.",
+            "createdAt": 1783441598000,
+            "updatedAt": 1783441598000
+          },
+          {
+            "id": 48,
+            "blogId": 19,
+            "commentedBy": {
+              "name": "Mr Admin",
+              "username": "mr.admin_",
+              "about": "Welcome to our community! I'm the platform administrator, responsible for maintaining a safe, respectful, and engaging environment for everyone. I oversee content moderation, manage platform features, support our writers and readers, and work to ensure the community remains welcoming, creative, and enjoyable for all.",
+              "joinedAt": 1781568000000
+            },
+            "commentContent": "This was a fantastic read from start to finish. I really enjoyed the way the ideas were explained in a simple and engaging manner.",
+            "createdAt": 1783441599000,
+            "updatedAt": 1783441599000
+          },
+          {
+            "id": 50,
+            "blogId": 19,
+            "commentedBy": {
+              "name": "rafael watson",
+              "username": "rafael_wat",
+              "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "I learned something new from this article today. Thank you for taking the time to write such detailed and useful content.",
+            "createdAt": 1783441599000,
+            "updatedAt": 1783441599000
+          },
+          {
+            "id": 52,
+            "blogId": 19,
+            "commentedBy": {
+              "name": "rafael watson",
+              "username": "rafael_wat",
+              "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "This is one of the better articles I've read on this topic recently. The content was organized well and provided real value.",
+            "createdAt": 1783441600000,
+            "updatedAt": 1783441600000
+          }
+        ]
+      }
+    }
+  ],
+  "getMyPoemComments": [
+    {
+      "id": 40,
+      "poemId": 28,
+      "commentContent": "The imagery in this poem is absolutely stunning. It creates a vivid journey that is both peaceful and emotionally uplifting.",
+      "createdAt": 1783441603000,
+      "updatedAt": 1783441603000,
+      "poem": {
+        "id": "28",
+        "title": "The Traveler's Path",
+        "content": "A winding road stretches beyond the horizon, inviting every traveler to follow its uncertain curves with hopeful eyes. Each step carries the weight of yesterday's lessons and the promise of tomorrow's discoveries. Mountains rise as challenges, yet they also offer breathtaking views to those who continue climbing. Rivers cross the path, teaching flexibility instead of resistance. Forests provide shade during moments of weariness, while open meadows remind the heart to celebrate simple joys. Along the journey, strangers become friends and quiet conversations become treasured memories. Every sunrise marks another beginning, every sunset another chapter gently closing behind. The traveler learns that destinations are meaningful, but the path itself shapes the soul far more deeply. Mistakes become guides instead of burdens, revealing stronger directions hidden beneath disappointment. Every storm eventually reveals clearer skies, and every difficult climb strengthens tired legs for greater adventures ahead. Birds soar freely overhead, encouraging the wandering spirit to trust unseen winds. Even when the road disappears beyond distant hills, faith continues one step at a time. The traveler finally understands that life's greatest treasure is not arriving first but walking with curiosity, kindness, resilience, and gratitude through every season the journey unfolds.",
+        "createdAt": 1783441549000,
+        "updatedAt": 1783441549000,
+        "author": {
+          "name": "rafael watson",
+          "username": "rafael_wat",
+          "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+          "joinedAt": 1783382400000
+        },
+        "likes": 2,
+        "comments": [
+          {
+            "id": 35,
+            "poemId": 28,
+            "commentedBy": {
+              "name": "amara love",
+              "username": "amaralove",
+              "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "This poem painted such vivid images in my mind. Every line carried a gentle beauty that stayed with me even after I finished reading.",
+            "createdAt": 1783441601000,
+            "updatedAt": 1783441601000
+          },
+          {
+            "id": 36,
+            "poemId": 28,
+            "commentedBy": {
+              "name": "amara love",
+              "username": "amaralove",
+              "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "I truly enjoyed the emotions woven throughout this poem. The words flowed naturally and created a peaceful, reflective atmosphere.",
+            "createdAt": 1783441602000,
+            "updatedAt": 1783441602000
+          },
+          {
+            "id": 38,
+            "poemId": 28,
+            "commentedBy": {
+              "name": "amara love",
+              "username": "amaralove",
+              "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "The verses have a calming and almost magical quality to them. Thank you for sharing such a meaningful and expressive piece.",
+            "createdAt": 1783441602000,
+            "updatedAt": 1783441602000
+          },
+          {
+            "id": 40,
+            "poemId": 28,
+            "commentedBy": {
+              "name": "rafael watson",
+              "username": "rafael_wat",
+              "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "The imagery in this poem is absolutely stunning. It creates a vivid journey that is both peaceful and emotionally uplifting.",
+            "createdAt": 1783441603000,
+            "updatedAt": 1783441603000
+          },
+          {
+            "id": 44,
+            "poemId": 28,
+            "commentedBy": {
+              "name": "alwin marwin",
+              "username": "alwin_",
+              "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "This is a wonderful poem filled with emotion, imagination, and elegance. Thank you for sharing such a heartfelt piece that encourages reflection and appreciation.",
+            "createdAt": 1783441605000,
+            "updatedAt": 1783441605000
+          }
+        ]
+      }
+    },
+    {
+      "id": 48,
+      "poemId": 22,
+      "commentContent": "Such a thoughtful and beautifully crafted poem. The emotions feel genuine, making it easy for readers to connect with every line.",
+      "createdAt": 1783441606000,
+      "updatedAt": 1783441606000,
+      "poem": {
+        "id": "22",
+        "title": "The Dancing Autumn Leaves",
+        "content": "When autumn arrives with its gentle breath, the trees begin to tell stories in shades of amber, crimson, and gold. Every leaf that once embraced the summer sun now prepares for a graceful farewell, drifting softly toward the waiting earth below. The wind becomes a playful companion, lifting each leaf into an elegant dance before placing it upon quiet forest paths. Children gather them into colorful piles, laughing as nature paints the world with warmth despite the cooling air. Birds continue their long journeys across distant skies, carrying songs that echo through the changing season. The scent of fresh pine and damp soil fills the morning, inviting wandering hearts to slow their hurried pace. Every fallen leaf reminds us that endings are not failures but preparations for new beginnings yet unseen. Trees release what they no longer need, trusting that spring will return with fresh blossoms and renewed hope. In the fading light of shorter days, beauty reveals itself in gentle transformation rather than constant perfection. Autumn teaches that change can be peaceful, graceful, and full of quiet wisdom. As the final leaves settle upon the earth, they become nourishment for tomorrow's forests, proving that every ending carries the hidden promise of another beginning waiting patiently beneath the seasons.",
+        "createdAt": 1783441546000,
+        "updatedAt": 1783441546000,
+        "author": {
+          "name": "arthur king",
+          "username": "arthur_k",
+          "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together.",
+          "joinedAt": 1783382400000
+        },
+        "likes": 0,
+        "comments": [
+          {
+            "id": 43,
+            "poemId": 22,
+            "commentedBy": {
+              "name": "Mr Admin",
+              "username": "mr.admin_",
+              "about": "Welcome to our community! I'm the platform administrator, responsible for maintaining a safe, respectful, and engaging environment for everyone. I oversee content moderation, manage platform features, support our writers and readers, and work to ensure the community remains welcoming, creative, and enjoyable for all.",
+              "joinedAt": 1781568000000
+            },
+            "commentContent": "This poem feels like a gentle conversation with nature. Every stanza brought a new image and emotion that made the experience unforgettable.",
+            "createdAt": 1783441604000,
+            "updatedAt": 1783441604000
+          },
+          {
+            "id": 48,
+            "poemId": 22,
+            "commentedBy": {
+              "name": "rafael watson",
+              "username": "rafael_wat",
+              "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "Such a thoughtful and beautifully crafted poem. The emotions feel genuine, making it easy for readers to connect with every line.",
+            "createdAt": 1783441606000,
+            "updatedAt": 1783441606000
+          }
+        ]
+      }
+    },
+    {
+      "id": 51,
+      "poemId": 19,
+      "commentContent": "There's something incredibly peaceful about the way this poem unfolds. Every sentence adds another layer of beauty and meaning to the overall experience.",
+      "createdAt": 1783441607000,
+      "updatedAt": 1783441607000,
+      "poem": {
+        "id": "19",
+        "title": "The Endless Ocean",
+        "content": "Beyond the edge of quiet shores, the endless ocean breathes with ancient rhythm. Every wave carries forgotten stories whispered by distant winds and wandering stars. The tides rise and fall like the heartbeat of the earth, reminding every traveler that change is the language of life. Seagulls glide effortlessly above sparkling waters while hidden creatures dance beneath the shimmering surface. The sun scatters rivers of gold across the sea until evening gently paints the horizon with crimson and violet dreams. Sailors search for new lands, poets search for inspiration, and dreamers search for themselves among the endless blue. The ocean listens without judgment, holding every secret within its immeasurable depths. Storms may arrive with roaring thunder, yet calm always returns after the fiercest waves have passed. Seashells resting upon the sand become tiny treasures, each carrying echoes of journeys too vast to imagine. The moon calls softly to the tides, weaving an invisible connection between sky and sea. Every ripple reminds us that even the smallest movement can travel farther than expected. Standing before the ocean teaches humility, patience, and wonder. It invites every soul to release fear into the waves and welcome courage with every incoming tide. In its endless embrace, we discover both the vastness of the world and the quiet strength hidden within ourselves.",
+        "createdAt": 1783441545000,
+        "updatedAt": 1783441545000,
+        "author": {
+          "name": "amara love",
+          "username": "amaralove",
+          "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+          "joinedAt": 1783382400000
+        },
+        "likes": 2,
+        "comments": [
+          {
+            "id": 46,
+            "poemId": 19,
+            "commentedBy": {
+              "name": "Mr Admin",
+              "username": "mr.admin_",
+              "about": "Welcome to our community! I'm the platform administrator, responsible for maintaining a safe, respectful, and engaging environment for everyone. I oversee content moderation, manage platform features, support our writers and readers, and work to ensure the community remains welcoming, creative, and enjoyable for all.",
+              "joinedAt": 1781568000000
+            },
+            "commentContent": "I truly enjoyed the emotions woven throughout this poem. The words flowed naturally and created a peaceful, reflective atmosphere.",
+            "createdAt": 1783441606000,
+            "updatedAt": 1783441606000
+          },
+          {
+            "id": 50,
+            "poemId": 19,
+            "commentedBy": {
+              "name": "Mr Admin",
+              "username": "mr.admin_",
+              "about": "Welcome to our community! I'm the platform administrator, responsible for maintaining a safe, respectful, and engaging environment for everyone. I oversee content moderation, manage platform features, support our writers and readers, and work to ensure the community remains welcoming, creative, and enjoyable for all.",
+              "joinedAt": 1781568000000
+            },
+            "commentContent": "Every stanza carries its own unique charm while contributing to the overall message. This is the kind of poem that stays in your thoughts long after reading it.",
+            "createdAt": 1783441607000,
+            "updatedAt": 1783441607000
+          },
+          {
+            "id": 51,
+            "poemId": 19,
+            "commentedBy": {
+              "name": "rafael watson",
+              "username": "rafael_wat",
+              "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "There's something incredibly peaceful about the way this poem unfolds. Every sentence adds another layer of beauty and meaning to the overall experience.",
+            "createdAt": 1783441607000,
+            "updatedAt": 1783441607000
+          },
+          {
+            "id": 56,
+            "poemId": 19,
+            "commentedBy": {
+              "name": "alwin marwin",
+              "username": "alwin_",
+              "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "This poem painted such vivid images in my mind. Every line carried a gentle beauty that stayed with me even after I finished reading.",
+            "createdAt": 1783441608000,
+            "updatedAt": 1783441608000
+          },
+          {
+            "id": 62,
+            "poemId": 19,
+            "commentedBy": {
+              "name": "alwin marwin",
+              "username": "alwin_",
+              "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "The imagery in this poem is absolutely stunning. It creates a vivid journey that is both peaceful and emotionally uplifting.",
+            "createdAt": 1783441610000,
+            "updatedAt": 1783441610000
+          }
+        ]
+      }
+    },
+    {
+      "id": 61,
+      "poemId": 27,
+      "commentContent": "This poem touched my heart in a quiet but meaningful way. I found myself reading it a second time just to appreciate its beauty even more.",
+      "createdAt": 1783441610000,
+      "updatedAt": 1783441610000,
+      "poem": {
+        "id": "27",
+        "title": "Under the Midnight Sky",
+        "content": "When daylight quietly folds its golden wings, the night unfolds a blanket woven from endless stars. The moon rises with calm elegance, pouring silver light across silent fields and peaceful rivers. Every constellation tells a story carried through generations, reminding dreamers that wonder has no beginning and no end. Crickets perform their evening symphony while cool breezes wander gently through sleeping forests. The darkness is never empty; it is filled with quiet conversations between distant galaxies and patient mountains. Every shooting star becomes a fleeting wish racing across eternity, leaving behind only amazement. The world slows beneath the midnight sky, inviting every restless heart to breathe a little deeper and listen a little longer. Shadows soften sharp edges, allowing imagination to paint landscapes untouched by daylight. Owls glide silently through ancient trees while lakes shimmer beneath the moon's gentle embrace. In the stillness, forgotten hopes begin to awaken, finding courage where fear once lingered. The stars remind us that even the smallest light can travel across unimaginable distances. Every night becomes a canvas where dreams gather strength before greeting the morning sun. Beneath the quiet heavens, the soul remembers that peace is not found in noise but in the calm spaces between every heartbeat.",
+        "createdAt": 1783441549000,
+        "updatedAt": 1783441549000,
+        "author": {
+          "name": "rafael watson",
+          "username": "rafael_wat",
+          "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+          "joinedAt": 1783382400000
+        },
+        "likes": 2,
+        "comments": [
+          {
+            "id": 39,
+            "poemId": 27,
+            "commentedBy": {
+              "name": "amara love",
+              "username": "amaralove",
+              "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "The imagery in this poem is absolutely stunning. It creates a vivid journey that is both peaceful and emotionally uplifting.",
+            "createdAt": 1783441603000,
+            "updatedAt": 1783441603000
+          },
+          {
+            "id": 61,
+            "poemId": 27,
+            "commentedBy": {
+              "name": "rafael watson",
+              "username": "rafael_wat",
+              "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+              "joinedAt": 1783382400000
+            },
+            "commentContent": "This poem touched my heart in a quiet but meaningful way. I found myself reading it a second time just to appreciate its beauty even more.",
+            "createdAt": 1783441610000,
+            "updatedAt": 1783441610000
+          }
+        ]
+      }
+    }
+  ],
+  "getMyPoems": [
+    {
+      "id": "26",
+      "title": "The Song of the Rain",
+      "content": "The rain arrives without a trumpet's call, yet every rooftop greets its gentle rhythm. Tiny droplets descend from silver clouds, stitching together the sky and earth with invisible threads of wonder. They kiss the leaves, awaken sleeping seeds, and wash away the dust of yesterday's hurried footsteps. Every puddle becomes a mirror reflecting pieces of the endless heavens above. Children laugh as they dance through the falling water, their joy echoing louder than distant thunder. Trees stretch their branches in quiet gratitude, drinking deeply from nature's generous gift. The rivers swell with renewed purpose, carrying stories from mountain peaks to waiting oceans. Even the smallest flower stands taller after the rain has passed, wearing sparkling jewels upon its petals. Storms may arrive with restless winds, but they always leave behind cleaner skies and brighter mornings. The rain teaches patience, reminding us that growth often begins beneath dark clouds. It whispers that tears are not always signs of sorrow; sometimes they are simply the beginning of healing. As the final drops disappear into the waiting earth, a rainbow quietly stretches across the horizon, celebrating hope after uncertainty. Every rainfall becomes a gentle promise that life continues, seasons change, and beauty often arrives disguised as an ordinary storm.",
+      "createdAt": 1783441548000,
+      "updatedAt": 1783441572000,
+      "author": {
+        "name": "rafael watson",
+        "username": "rafael_wat",
+        "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+        "joinedAt": 1783382400000
+      },
+      "likes": 2,
+      "comments": [
+        {
+          "id": 47,
+          "poemId": 26,
+          "commentedBy": {
+            "name": "Mr Admin",
+            "username": "mr.admin_",
+            "about": "Welcome to our community! I'm the platform administrator, responsible for maintaining a safe, respectful, and engaging environment for everyone. I oversee content moderation, manage platform features, support our writers and readers, and work to ensure the community remains welcoming, creative, and enjoyable for all.",
+            "joinedAt": 1781568000000
+          },
+          "commentContent": "I really connected with the emotions expressed in this poem. The ending was especially powerful and left a lasting impression on me.",
+          "createdAt": 1783441606000,
+          "updatedAt": 1783441606000
+        },
+        {
+          "id": 52,
+          "poemId": 26,
+          "commentedBy": {
+            "name": "amara love",
+            "username": "amaralove",
+            "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "This poem painted such vivid images in my mind. Every line carried a gentle beauty that stayed with me even after I finished reading.",
+          "createdAt": 1783441607000,
+          "updatedAt": 1783441607000
+        },
+        {
+          "id": 58,
+          "poemId": 26,
+          "commentedBy": {
+            "name": "amara love",
+            "username": "amaralove",
+            "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "I admire how effortlessly this poem blends imagination with emotion. It was a joy to read from the first line to the last.",
+          "createdAt": 1783441609000,
+          "updatedAt": 1783441609000
+        }
+      ],
+      "archive": false
+    },
+    {
+      "id": "27",
+      "title": "Under the Midnight Sky",
+      "content": "When daylight quietly folds its golden wings, the night unfolds a blanket woven from endless stars. The moon rises with calm elegance, pouring silver light across silent fields and peaceful rivers. Every constellation tells a story carried through generations, reminding dreamers that wonder has no beginning and no end. Crickets perform their evening symphony while cool breezes wander gently through sleeping forests. The darkness is never empty; it is filled with quiet conversations between distant galaxies and patient mountains. Every shooting star becomes a fleeting wish racing across eternity, leaving behind only amazement. The world slows beneath the midnight sky, inviting every restless heart to breathe a little deeper and listen a little longer. Shadows soften sharp edges, allowing imagination to paint landscapes untouched by daylight. Owls glide silently through ancient trees while lakes shimmer beneath the moon's gentle embrace. In the stillness, forgotten hopes begin to awaken, finding courage where fear once lingered. The stars remind us that even the smallest light can travel across unimaginable distances. Every night becomes a canvas where dreams gather strength before greeting the morning sun. Beneath the quiet heavens, the soul remembers that peace is not found in noise but in the calm spaces between every heartbeat.",
+      "createdAt": 1783441549000,
+      "updatedAt": 1783441549000,
+      "author": {
+        "name": "rafael watson",
+        "username": "rafael_wat",
+        "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+        "joinedAt": 1783382400000
+      },
+      "likes": 2,
+      "comments": [
+        {
+          "id": 39,
+          "poemId": 27,
+          "commentedBy": {
+            "name": "amara love",
+            "username": "amaralove",
+            "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "The imagery in this poem is absolutely stunning. It creates a vivid journey that is both peaceful and emotionally uplifting.",
+          "createdAt": 1783441603000,
+          "updatedAt": 1783441603000
+        },
+        {
+          "id": 61,
+          "poemId": 27,
+          "commentedBy": {
+            "name": "rafael watson",
+            "username": "rafael_wat",
+            "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "This poem touched my heart in a quiet but meaningful way. I found myself reading it a second time just to appreciate its beauty even more.",
+          "createdAt": 1783441610000,
+          "updatedAt": 1783441610000
+        }
+      ],
+      "archive": false
+    },
+    {
+      "id": "28",
+      "title": "The Traveler's Path",
+      "content": "A winding road stretches beyond the horizon, inviting every traveler to follow its uncertain curves with hopeful eyes. Each step carries the weight of yesterday's lessons and the promise of tomorrow's discoveries. Mountains rise as challenges, yet they also offer breathtaking views to those who continue climbing. Rivers cross the path, teaching flexibility instead of resistance. Forests provide shade during moments of weariness, while open meadows remind the heart to celebrate simple joys. Along the journey, strangers become friends and quiet conversations become treasured memories. Every sunrise marks another beginning, every sunset another chapter gently closing behind. The traveler learns that destinations are meaningful, but the path itself shapes the soul far more deeply. Mistakes become guides instead of burdens, revealing stronger directions hidden beneath disappointment. Every storm eventually reveals clearer skies, and every difficult climb strengthens tired legs for greater adventures ahead. Birds soar freely overhead, encouraging the wandering spirit to trust unseen winds. Even when the road disappears beyond distant hills, faith continues one step at a time. The traveler finally understands that life's greatest treasure is not arriving first but walking with curiosity, kindness, resilience, and gratitude through every season the journey unfolds.",
+      "createdAt": 1783441549000,
+      "updatedAt": 1783441549000,
+      "author": {
+        "name": "rafael watson",
+        "username": "rafael_wat",
+        "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+        "joinedAt": 1783382400000
+      },
+      "likes": 2,
+      "comments": [
+        {
+          "id": 35,
+          "poemId": 28,
+          "commentedBy": {
+            "name": "amara love",
+            "username": "amaralove",
+            "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "This poem painted such vivid images in my mind. Every line carried a gentle beauty that stayed with me even after I finished reading.",
+          "createdAt": 1783441601000,
+          "updatedAt": 1783441601000
+        },
+        {
+          "id": 36,
+          "poemId": 28,
+          "commentedBy": {
+            "name": "amara love",
+            "username": "amaralove",
+            "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "I truly enjoyed the emotions woven throughout this poem. The words flowed naturally and created a peaceful, reflective atmosphere.",
+          "createdAt": 1783441602000,
+          "updatedAt": 1783441602000
+        },
+        {
+          "id": 38,
+          "poemId": 28,
+          "commentedBy": {
+            "name": "amara love",
+            "username": "amaralove",
+            "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "The verses have a calming and almost magical quality to them. Thank you for sharing such a meaningful and expressive piece.",
+          "createdAt": 1783441602000,
+          "updatedAt": 1783441602000
+        },
+        {
+          "id": 40,
+          "poemId": 28,
+          "commentedBy": {
+            "name": "rafael watson",
+            "username": "rafael_wat",
+            "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "The imagery in this poem is absolutely stunning. It creates a vivid journey that is both peaceful and emotionally uplifting.",
+          "createdAt": 1783441603000,
+          "updatedAt": 1783441603000
+        },
+        {
+          "id": 44,
+          "poemId": 28,
+          "commentedBy": {
+            "name": "alwin marwin",
+            "username": "alwin_",
+            "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "This is a wonderful poem filled with emotion, imagination, and elegance. Thank you for sharing such a heartfelt piece that encourages reflection and appreciation.",
+          "createdAt": 1783441605000,
+          "updatedAt": 1783441605000
+        }
+      ],
+      "archive": false
+    },
+    {
+      "id": "29",
+      "title": "The Flame of Hope",
+      "content": "Within the quiet corners of every human heart burns a small but steadfast flame. It flickers during moments of doubt, yet it refuses to surrender completely to the surrounding darkness. Winds of hardship may bend its light, but they cannot erase the warmth it offers. Hope speaks softly rather than loudly, encouraging weary souls to take one more step when the road feels endless. Every kind word becomes another spark feeding the gentle fire. Every act of forgiveness adds fresh warmth to its glowing embrace. The strongest trees once began as fragile seeds hidden beneath cold earth, patiently waiting for their season to bloom. Likewise, dreams often grow in silence long before the world notices their beauty. The flame reminds us that courage is not the absence of fear but the decision to move forward despite it. Friends, family, and strangers alike may gather around this light, finding comfort in its quiet presence. As years pass, the flame continues to shine through victories and failures alike, illuminating paths once hidden by uncertainty. Hold it carefully, share it generously, and protect it through every storm. For as long as hope continues to burn within the heart, tomorrow will always carry the possibility of a brighter dawn.",
+      "createdAt": 1783441549000,
+      "updatedAt": 1783441549000,
+      "author": {
+        "name": "rafael watson",
+        "username": "rafael_wat",
+        "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect.",
+        "joinedAt": 1783382400000
+      },
+      "likes": 3,
+      "comments": [
+        {
+          "id": 63,
+          "poemId": 29,
+          "commentedBy": {
+            "name": "cindy cole",
+            "username": "cindy_cole",
+            "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique.",
+            "joinedAt": 1783382400000
+          },
+          "commentContent": "The imagery in this poem is absolutely stunning. It creates a vivid journey that is both peaceful and emotionally uplifting.",
+          "createdAt": 1783441610000,
+          "updatedAt": 1783441610000
+        }
+      ],
+      "archive": false
+    }
+  ]
+}
