@@ -1,93 +1,93 @@
 [
   {
-    "id": "41",
-    "sample": "Hello! I'd like to apply to become a blogger because I enjoy writing informative articles that help people learn new skills and ideas. I believe my content will provide value to readers through practical knowledge and engaging discussions. Here is a sample blog:\n\nTitle: Building Better Habits\n\nSmall habits often create the biggest changes over time. Instead of trying to transform your entire routine overnight, focus on improving one habit at a time. Consistency matters more than perfection, and even five minutes of daily effort can produce meaningful long-term results. By tracking your progress and celebrating small wins, you'll stay motivated and continue building positive momentum.",
-    "requestedBy": {
-      "name": "alwin marwin",
-      "username": "alwin_",
-      "joinedAt": 1783382400000,
-      "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day."
-    },
-    "requestedDate": 1783441520000,
-    "status": "accepted",
-    "role": "blogger"
-  },
-  {
-    "id": "42",
+    "id": "62",
     "sample": "I'd like to apply as a blogger because I enjoy sharing practical insights alongside personal reflections. My goal is to write articles that educate, inspire, and encourage thoughtful conversations within the community. Here is a sample blog:\n\nTitle: The Value of Lifelong Learning\n\nLearning doesn't end after school\u2014it continues throughout life. Every new skill, book, or conversation expands our perspective and helps us adapt to an ever-changing world. By remaining curious and embracing continuous learning, we become better problem-solvers, stronger communicators, and more confident individuals prepared for future opportunities.",
     "requestedBy": {
       "name": "arthur king",
       "username": "arthur_k",
-      "joinedAt": 1783382400000,
+      "joinedAt": 1783728000000,
       "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together."
     },
-    "requestedDate": 1783441520000,
+    "requestedDate": 1783744477000,
     "status": "accepted",
     "role": "blogger"
   },
   {
-    "id": "43",
+    "id": "63",
+    "sample": "Hello! I'd like to apply to become a blogger because I enjoy writing informative articles that help people learn new skills and ideas. I believe my content will provide value to readers through practical knowledge and engaging discussions. Here is a sample blog:\n\nTitle: Building Better Habits\n\nSmall habits often create the biggest changes over time. Instead of trying to transform your entire routine overnight, focus on improving one habit at a time. Consistency matters more than perfection, and even five minutes of daily effort can produce meaningful long-term results. By tracking your progress and celebrating small wins, you'll stay motivated and continue building positive momentum.",
+    "requestedBy": {
+      "name": "alwin marwin",
+      "username": "alwin_",
+      "joinedAt": 1783728000000,
+      "about": "I'm Alwin Marwin, a passionate blogger who writes about technology, productivity, personal development, and modern digital trends. My goal is to create informative, engaging, and practical content that helps readers learn something new every day."
+    },
+    "requestedDate": 1783744477000,
+    "status": "accepted",
+    "role": "blogger"
+  },
+  {
+    "id": "64",
     "sample": "I would love to contribute as a blogger because I enjoy writing thoughtful articles that encourage reflection and personal growth. I hope my posts help readers discover fresh perspectives and meaningful ideas. Here is a sample blog:\n\nTitle: Finding Peace in Simple Moments\n\nModern life often moves at a fast pace, making it easy to overlook the beauty of ordinary moments. Taking time to enjoy a quiet morning, a meaningful conversation, or a peaceful walk can improve both mental well-being and creativity. Appreciating these small experiences helps us remain grounded while navigating life's daily challenges.",
     "requestedBy": {
       "name": "rafael watson",
       "username": "rafael_wat",
-      "joinedAt": 1783382400000,
+      "joinedAt": 1783728000000,
       "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect."
     },
-    "requestedDate": 1783441521000,
+    "requestedDate": 1783744477000,
     "status": "declined",
     "role": "blogger"
   },
   {
-    "id": "44",
-    "sample": "Hello, I'd like to apply to become a poet on this platform because I enjoy expressing emotions and life experiences through poetry. I believe my poems can inspire readers and create meaningful connections within the community. Here is a sample poem:\n\nTitle: A Quiet Dawn\n\nAs morning paints the silent sky,\nThe gentle breeze begins to sigh.\nEach golden ray, a hopeful start,\nAwakens dreams within the heart.\n\nThe birds compose their joyful song,\nReminding us where we belong.\nFor every sunrise softly proves,\nThat hope still blooms and life still moves.",
-    "requestedBy": {
-      "name": "cindy cole",
-      "username": "cindy_cole",
-      "joinedAt": 1783382400000,
-      "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique."
-    },
-    "requestedDate": 1783441521000,
-    "status": "declined",
-    "role": "poet"
-  },
-  {
-    "id": "45",
+    "id": "65",
     "sample": "Greetings! I would love the opportunity to share my poetry with this wonderful community. My writing focuses on hope, love, and the beauty found in everyday moments. Here is a sample poem:\n\nTitle: Whispering Leaves\n\nThe leaves dance softly in the breeze,\nSharing stories with the trees.\nEach falling leaf, a gentle guide,\nTeaching hearts to flow with time.\n\nThough seasons fade and colors change,\nLife continues, strange yet kind.\nWithin each ending waits a start,\nForever blooming in the heart.",
     "requestedBy": {
       "name": "amara love",
       "username": "amaralove",
-      "joinedAt": 1783382400000,
+      "joinedAt": 1783728000000,
       "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable."
     },
-    "requestedDate": 1783441521000,
+    "requestedDate": 1783744477000,
     "status": "accepted",
     "role": "poet"
   },
   {
-    "id": "46",
+    "id": "66",
     "sample": "I'd like to join as a poet because writing has always been my favorite way to express thoughts and emotions. I hope my poems encourage readers to pause, reflect, and find inspiration in everyday life. Here is a sample poem:\n\nTitle: The Lantern\n\nOne little light against the night,\nCan turn the darkest path to bright.\nA simple smile, a helping hand,\nCan heal a heart and help it stand.\n\nThough storms may shake the tallest tree,\nHope still whispers, 'Just believe.'\nCarry kindness as your flame,\nAnd every soul you'll gently change.",
     "requestedBy": {
       "name": "arthur king",
       "username": "arthur_k",
-      "joinedAt": 1783382400000,
+      "joinedAt": 1783728000000,
       "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together."
     },
-    "requestedDate": 1783441521000,
+    "requestedDate": 1783744477000,
     "status": "accepted",
     "role": "poet"
   },
   {
-    "id": "47",
+    "id": "67",
     "sample": "I am applying to become a poet because I enjoy transforming emotions into meaningful verses. I hope my poetry encourages readers to appreciate life's quiet beauty and enduring hope. Here is a sample poem:\n\nTitle: Ocean's Heart\n\nBeyond the waves the silence grows,\nWhere every restless dream still flows.\nThe moon reflects upon the sea,\nA quiet song of harmony.\n\nEach rising tide, each falling shore,\nReminds us life is always more.\nWith every wave that meets the sand,\nHope returns with gentle hands.",
     "requestedBy": {
       "name": "rafael watson",
       "username": "rafael_wat",
-      "joinedAt": 1783382400000,
+      "joinedAt": 1783728000000,
       "about": "I'm Rafael Watson, a poet inspired by life's quiet moments, meaningful relationships, and the beauty of the natural world. My poems explore themes of love, resilience, dreams, and self-discovery, inviting readers to pause and reflect."
     },
-    "requestedDate": 1783441522000,
+    "requestedDate": 1783744477000,
     "status": "accepted",
+    "role": "poet"
+  },
+  {
+    "id": "68",
+    "sample": "Hello, I'd like to apply to become a poet on this platform because I enjoy expressing emotions and life experiences through poetry. I believe my poems can inspire readers and create meaningful connections within the community. Here is a sample poem:\n\nTitle: A Quiet Dawn\n\nAs morning paints the silent sky,\nThe gentle breeze begins to sigh.\nEach golden ray, a hopeful start,\nAwakens dreams within the heart.\n\nThe birds compose their joyful song,\nReminding us where we belong.\nFor every sunrise softly proves,\nThat hope still blooms and life still moves.",
+    "requestedBy": {
+      "name": "cindy cole",
+      "username": "cindy_cole",
+      "joinedAt": 1783728000000,
+      "about": "Hello All! I'm Cindy Cole, an avid reader who enjoys exploring fresh ideas, heartfelt stories, and creative poetry from talented writers. I'm here to discover inspiring content, engage with the community through thoughtful discussions, and celebrate the creativity that makes every post unique."
+    },
+    "requestedDate": 1783744477000,
+    "status": "declined",
     "role": "poet"
   }
 ]

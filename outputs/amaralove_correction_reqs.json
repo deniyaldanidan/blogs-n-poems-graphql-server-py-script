@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "id": 42,
+    "correction": "Thank you for submitting your poem. Please review it for grammar, spelling, and punctuation errors while preserving its poetic style. A few minor corrections will improve its readability without changing its meaning.",
+    "contentId": 50,
+    "contentType": "poem",
+    "user": {
+      "name": "amara love",
+      "username": "amaralove",
+      "joinedAt": 1783728000000,
+      "about": "Hello, I'm Amara Love, a poet who finds inspiration in nature, emotions, hope, and everyday moments. Through my poetry, I aim to connect with readers by expressing feelings that are both deeply personal and universally relatable."
+    },
+    "deadline": 1784117111000,
+    "updatedAt": 1783744520000,
+    "status": "corrected",
+    "correctionContent": {
+      "title": "The Endless Ocean",
+      "description": null,
+      "content": "Beyond the edge of quiet shores, the endless ocean breathes with ancient rhythm. Every wave carries forgotten stories whispered by distant winds and wandering stars. The tides rise and fall like the heartbeat of the earth, reminding every traveler that change is the language of life. Seagulls glide effortlessly above sparkling waters while hidden creatures dance beneath the shimmering surface. The sun scatters rivers of gold across the sea until evening gently paints the horizon with crimson and violet dreams. Sailors search for new lands, poets search for inspiration, and dreamers search for themselves among the endless blue. The ocean listens without judgment, holding every secret within its immeasurable depths. Storms may arrive with roaring thunder, yet calm always returns after the fiercest waves have passed. Seashells resting upon the sand become tiny treasures, each carrying echoes of journeys too vast to imagine. The moon calls softly to the tides, weaving an invisible connection between sky and sea. Every ripple reminds us that even the smallest movement can travel farther than expected. Standing before the ocean teaches humility, patience, and wonder. It invites every soul to release fear into the waves and welcome courage with every incoming tide. In its endless embrace, we discover both the vastness of the world and the quiet strength hidden within ourselves.",
+      "createdAt": 1783744499000,
+      "updatedAt": 1783744520000,
+      "archive": false
+    }
+  }
+]

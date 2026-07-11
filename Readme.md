@@ -29,3 +29,6 @@ A bunch of PY-Scripts to interact with the developed Graphql Server - [BLOGS-N-P
   - [x] Query each users-items (likes, comments, blogs & poems)
   - [x] Query all blogs & poems
 -----
+
+> [!warning]
+> I used Threading in here, It's kinda looks like a bad idea, But i just did it for a practice. But it is not recommended

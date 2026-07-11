@@ -1,3 +1,4 @@
+import concurrent.futures as cfutures
 import json
 import time
 from random import choice
@@ -31,29 +32,34 @@ def phase_5():
     poem_ids = [int(x["id"]) for x in poems]
     users = list(USER_CREDENTIALS)
 
-    # * like-blogs - I need 20 like-actions to happen
-    for i in range(0, 20):
-        like_blog(choice(users), choice(blog_ids))
+    # * like-blogs/like-poems - I need 30 actions to happen
+    with cfutures.ThreadPoolExecutor() as executor:
+        for _ in range(0, 25):
+            executor.submit(like_blog, choice(users), choice(blog_ids))
+            executor.submit(like_poem, choice(users), choice(poem_ids))
+            executor.submit(
+                add_blog_comment,
+                choice(users),
+                {"id": choice(blog_ids), "comment": choice(blog_comments)},
+            )
+            executor.submit(
+                add_poem_comment,
+                choice(users),
+                {"id": choice(poem_ids), "comment": choice(poem_comments)},
+            )
 
-    # * like-poems - I need 25 like-actions to happen
-    for i in range(0, 25):
-        like_poem(choice(users), choice(poem_ids))
+    #  like-poems - I need 20 like-actions to happen
+    # for i in range(0, 25):
 
-    # * comment-blogs - I need 25 blog-comment-actions to happen
-    for i in range(0, 25):
-        add_blog_comment(
-            choice(users), {"id": choice(blog_ids), "comment": choice(blog_comments)}
-        )
+    #  comment-blogs - I need 25 blog-comment-actions to happen
+    # for i in range(0, 25):
 
-    # * comment-poems - I need 30 user-comment-actions to happen
-    for i in range(0, 30):
-        add_poem_comment(
-            choice(users), {"id": choice(poem_ids), "comment": choice(poem_comments)}
-        )
+    # comment-poems - I need 30 user-comment-actions to happen
+    # for i in range(0, 30):
 
     print("Comments & likes actions are done, Sleeping for 4 seconds")
     time.sleep(4)
-    for user in users:
-        get_user_items(user)
     get_all_blogs_poems()
+    with cfutures.ThreadPoolExecutor() as executor:
+        executor.map(get_user_items, users)
     print("End of PHASE_5")

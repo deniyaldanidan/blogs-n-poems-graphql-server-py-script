@@ -1,93 +1,70 @@
 [
   {
-    "id": 19,
+    "id": 37,
     "correction": "Thank you for your submission. Please review your blog for grammar, spelling, and punctuation errors before resubmitting. Improving the overall readability will help readers better understand your content.",
-    "contentId": 20,
+    "contentId": 44,
     "contentType": "blog",
     "user": {
       "name": "arthur king",
       "username": "arthur_k",
-      "joinedAt": 1783382400000,
+      "joinedAt": 1783728000000,
       "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together."
     },
-    "deadline": 1784102155000,
-    "updatedAt": 1783441570000,
+    "deadline": 1784055907000,
+    "updatedAt": 1783744520000,
     "status": "corrected",
     "correctionContent": {
-      "title": "Getting Started with Cloud Computing",
-      "description": "An introduction to cloud computing, its benefits, deployment models, and why businesses are embracing the cloud.",
-      "content": "Cloud computing has transformed the way individuals and organizations store, manage, and process data. Instead of relying solely on physical servers located within company offices, businesses can rent computing resources over the internet from cloud service providers. This approach reduces upfront infrastructure costs while offering scalability, reliability, and flexibility. The three primary service models are Infrastructure as a Service, Platform as a Service, and Software as a Service. Each model provides different levels of control and management depending on business needs. Organizations can choose between public, private, hybrid, or multi-cloud deployment strategies based on security requirements and operational goals. Cloud computing also enables remote collaboration by allowing employees to access applications and files securely from anywhere with an internet connection. Features such as automated backups, disaster recovery, and elastic resource allocation help organizations improve resilience while minimizing downtime. Security remains a shared responsibility between cloud providers and customers, making proper identity management, encryption, and monitoring essential. As cloud technologies continue to evolve, businesses are increasingly integrating artificial intelligence, serverless computing, and container orchestration into their cloud environments. Understanding cloud computing has become a valuable skill for developers, IT professionals, and business leaders alike. Organizations that successfully adopt cloud solutions often gain improved operational efficiency, faster product development, and greater agility in responding to changing market demands.",
-      "createdAt": 1783441544000,
-      "updatedAt": 1783441570000,
+      "title": "The Importance of Cybersecurity in the Digital Age",
+      "description": "Explore why cybersecurity is critical for individuals and organizations in an increasingly connected world.",
+      "content": "Cybersecurity has become one of the most important aspects of modern technology as digital systems continue to expand across every industry. Individuals and organizations rely on computers, smartphones, cloud services, and online platforms to store valuable information and conduct daily operations. This increased connectivity also creates opportunities for cybercriminals to exploit vulnerabilities through phishing attacks, ransomware, malware, and data breaches. Protecting digital assets requires a combination of technical solutions, employee awareness, and strong security policies. Organizations should implement multi-factor authentication, regularly update software, encrypt sensitive data, and continuously monitor their networks for suspicious activity. Security awareness training plays an equally important role because human error remains one of the leading causes of successful cyberattacks. Businesses should establish incident response plans to quickly detect, contain, and recover from security incidents while minimizing operational disruption. Governments and international organizations continue developing cybersecurity frameworks to strengthen digital resilience and protect critical infrastructure. Emerging technologies such as artificial intelligence are helping security teams identify threats more quickly, although attackers are also using advanced tools to create increasingly sophisticated attacks. As digital transformation accelerates, cybersecurity should be viewed as an ongoing process rather than a one-time investment. Building a culture of security, adopting best practices, and continuously improving defenses will help individuals and organizations reduce risk while maintaining trust in an increasingly connected world.",
+      "createdAt": 1783744499000,
+      "updatedAt": 1783744520000,
       "archive": false
     }
   },
   {
-    "id": 21,
-    "correction": "We've reviewed your blog and recommend making a few revisions before publication. Please improve sentence clarity, remove repetitive content, and ensure the formatting is consistent throughout the article.",
-    "contentId": 19,
-    "contentType": "blog",
-    "user": {
-      "name": "arthur king",
-      "username": "arthur_k",
-      "joinedAt": 1783382400000,
-      "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together."
-    },
-    "deadline": 1783814156000,
-    "updatedAt": 1783441570000,
-    "status": "corrected",
-    "correctionContent": {
-      "title": "Why Responsive Web Design Matters More Than Ever",
-      "description": "Learn why responsive web design is essential for modern websites and how it improves user experience across all devices.",
-      "content": "Responsive web design has become a fundamental requirement for creating successful websites in today's digital landscape. With users accessing websites from smartphones, tablets, laptops, and desktop computers, a website must adapt seamlessly to different screen sizes and resolutions. A responsive design ensures that layouts, images, navigation menus, and typography remain easy to use regardless of the device being used. Beyond improving user experience, responsive websites contribute significantly to search engine optimization because search engines prioritize mobile-friendly content. Businesses that fail to optimize their websites for smaller screens risk losing customers who expect fast-loading and visually appealing experiences. Modern CSS technologies such as Flexbox, Grid, and media queries make it easier than ever for developers to build adaptive layouts without maintaining separate mobile websites. Performance optimization is equally important, as responsive websites should deliver compressed images, efficient code, and fast loading times. Accessibility should also be considered by ensuring readable fonts, proper color contrast, and keyboard navigation support. As new devices continue to emerge, responsive design remains a future-proof approach that reduces maintenance costs while delivering consistent branding across platforms. Investing in responsive web development ultimately leads to higher customer satisfaction, improved conversion rates, and stronger online visibility. Whether creating a personal portfolio, an e-commerce platform, or a business website, responsive design should be treated as a core principle rather than an optional feature.",
-      "createdAt": 1783441544000,
-      "updatedAt": 1783441571000,
-      "archive": false
-    }
-  },
-  {
-    "id": 22,
-    "correction": "Thank you for submitting your poem. Please review it for grammar, spelling, and punctuation errors while preserving its poetic style. A few minor corrections will improve its readability without changing its meaning.",
-    "contentId": 25,
+    "id": 40,
+    "correction": "Your poem has a beautiful concept, but the flow between several verses could be improved. Please revise the line arrangement and rhythm to create a smoother reading experience before resubmitting.",
+    "contentId": 54,
     "contentType": "poem",
     "user": {
       "name": "arthur king",
       "username": "arthur_k",
-      "joinedAt": 1783382400000,
+      "joinedAt": 1783728000000,
       "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together."
     },
-    "deadline": 1783752960000,
-    "updatedAt": 1783441571000,
-    "status": "declined",
+    "deadline": 1784412311000,
+    "updatedAt": 1783744520000,
+    "status": "corrected",
+    "correctionContent": {
+      "title": "The Dancing Autumn Leaves",
+      "description": null,
+      "content": "When autumn arrives with its gentle breath, the trees begin to tell stories in shades of amber, crimson, and gold. Every leaf that once embraced the summer sun now prepares for a graceful farewell, drifting softly toward the waiting earth below. The wind becomes a playful companion, lifting each leaf into an elegant dance before placing it upon quiet forest paths. Children gather them into colorful piles, laughing as nature paints the world with warmth despite the cooling air. Birds continue their long journeys across distant skies, carrying songs that echo through the changing season. The scent of fresh pine and damp soil fills the morning, inviting wandering hearts to slow their hurried pace. Every fallen leaf reminds us that endings are not failures but preparations for new beginnings yet unseen. Trees release what they no longer need, trusting that spring will return with fresh blossoms and renewed hope. In the fading light of shorter days, beauty reveals itself in gentle transformation rather than constant perfection. Autumn teaches that change can be peaceful, graceful, and full of quiet wisdom. As the final leaves settle upon the earth, they become nourishment for tomorrow's forests, proving that every ending carries the hidden promise of another beginning waiting patiently beneath the seasons.",
+      "createdAt": 1783744500000,
+      "updatedAt": 1783744521000,
+      "archive": false
+    }
+  },
+  {
+    "id": 41,
+    "correction": "We've reviewed your poem and recommend a few revisions before publication. Please refine the wording, remove any repetitive lines, and ensure the formatting and stanza breaks are consistent throughout the poem.",
+    "contentId": 55,
+    "contentType": "poem",
+    "user": {
+      "name": "arthur king",
+      "username": "arthur_k",
+      "joinedAt": 1783728000000,
+      "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together."
+    },
+    "deadline": 1784401511000,
+    "updatedAt": 1783744520000,
+    "status": "corrected",
     "correctionContent": {
       "title": "The Lantern of Kindness",
       "description": null,
       "content": "Imagine a small lantern glowing warmly on a quiet evening path, offering light to every traveler without asking for anything in return. Its flame is not fueled by oil alone but by kindness, compassion, and generosity shared between hearts. Every smile offered to a stranger becomes another spark within its gentle glow. Every helping hand strengthens its light against the darkness of uncertainty. The lantern shines brightest not because it is large, but because it refuses to stop illuminating the way for others. Along life's winding roads, people may stumble, lose direction, or become discouraged by unexpected storms. Yet even the smallest light can restore hope when all else seems uncertain. Kindness spreads quietly, much like the lantern's glow reaching farther than its humble size suggests. A single encouraging word may inspire courage that lasts a lifetime. One thoughtful action can begin a chain of goodness extending far beyond imagination. The lantern reminds us that true greatness is measured not by wealth or power, but by the warmth we bring into the lives of others. As one traveler lights another lantern, the darkness slowly gives way to countless shining lights. Together they transform lonely paths into welcoming journeys, proving that compassion has the remarkable power to brighten the entire world.",
-      "createdAt": 1783441547000,
-      "updatedAt": 1783441571000,
-      "archive": true
-    }
-  },
-  {
-    "id": 23,
-    "correction": "Your poem has a beautiful concept, but the flow between several verses could be improved. Please revise the line arrangement and rhythm to create a smoother reading experience before resubmitting.",
-    "contentId": 23,
-    "contentType": "poem",
-    "user": {
-      "name": "arthur king",
-      "username": "arthur_k",
-      "joinedAt": 1783382400000,
-      "about": "I'm Arthur King, a writer who enjoys blending thoughtful blogging with expressive poetry. Whether I'm sharing practical knowledge through articles or capturing emotions through verses, I believe words have the power to inspire, educate, and bring people together."
-    },
-    "deadline": 1784084161000,
-    "updatedAt": 1783441571000,
-    "status": "corrected",
-    "correctionContent": {
-      "title": "The Mountain's Silent Promise",
-      "description": null,
-      "content": "Far beyond the busy cities stands the ancient mountain, watching generations come and go with timeless patience. Its rocky cliffs have witnessed countless sunrises, storms, and silent winters without ever losing their quiet strength. Every traveler who begins the climb carries different dreams, fears, and hopes, yet the mountain welcomes each one without judgment. The winding trails demand effort, perseverance, and courage, teaching lessons that no classroom could ever fully explain. Along the journey, sparkling streams offer refreshment while gentle breezes cool the weary soul. Wildflowers bloom between weathered stones, proving that beauty often grows in the most unexpected places. As the path grows steeper, every step becomes more meaningful, and every breath carries greater determination. Finally reaching the summit reveals a breathtaking horizon stretching endlessly in every direction. From such heights, worries appear smaller, and gratitude grows larger than fear. The mountain whispers no words, yet its silence speaks of resilience, patience, and unwavering purpose. It reminds every climber that greatness is earned one careful step at a time, never through shortcuts or haste. Long after the descent begins, the strength discovered upon the mountain continues to live within the heart, guiding future journeys with confidence and quiet hope.",
-      "createdAt": 1783441546000,
-      "updatedAt": 1783441571000,
+      "createdAt": 1783744500000,
+      "updatedAt": 1783744520000,
       "archive": false
     }
   }
